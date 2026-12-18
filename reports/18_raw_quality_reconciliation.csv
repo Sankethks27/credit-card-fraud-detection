@@ -1,0 +1,11 @@
+measure,day1,day2,status
+missing_values,0.0,0.0,Passed
+infinite_values,0.0,0.0,Passed
+exact_duplicate_extra_rows,1081.0,1081.0,Passed
+exact_duplicate_group_rows,1854.0,1854.0,Passed
+same_serving_predictor_extra_rows,9144.0,9144.0,Passed
+same_serving_predictor_group_rows,14293.0,14293.0,Passed
+conflicting_label_groups,0.0,0.0,Passed
+time_min_seconds,0.0,0.0,Passed
+time_max_seconds,172792.0,172792.0,Passed
+zero_amount_rows,1825.0,1825.0,Passed

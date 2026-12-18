@@ -1,0 +1,7 @@
+artifact,instruction
+data/processed/train.parquet,Use only training partition for Day 3 EDA
+data/processed/validation.parquet,Reserved for model comparison
+data/processed/test.parquet,Reserved until Day 8
+data/processed/cleaned_transactions.parquet,All partitions; do not use for EDA or fitting
+docs/frozen_split_plan.json,"Verify schema, cutoffs and hashes"
+reports/34_day2_summary.json,Verify checks and frozen artifacts

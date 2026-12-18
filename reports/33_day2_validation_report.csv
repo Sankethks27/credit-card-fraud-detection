@@ -1,0 +1,144 @@
+check,status
+Required file reports/16_day1_summary.json,Passed
+Committed input reports/16_day1_summary.json,Passed
+Required file docs/fraud_modeling_plan.json,Passed
+Committed input docs/fraud_modeling_plan.json,Passed
+Required file requirements.txt,Passed
+Committed input requirements.txt,Passed
+Required file .gitignore,Passed
+Committed input .gitignore,Passed
+Required file notebooks/01_data_understanding.ipynb,Passed
+Committed input notebooks/01_data_understanding.ipynb,Passed
+Committed inputs unchanged,Passed
+Day 1 completed,Passed
+Locked modeling plan unchanged,Passed
+Ratios frozen and cutoffs not yet computed,Passed
+No prior fitting/splitting,Passed
+Source exists,Passed
+Source hash and size match Day 1,Passed
+Source ignored,Passed
+No data or models tracked,Passed
+Python major/minor matches,Passed
+Version matches numpy,Passed
+Version matches pandas,Passed
+Version matches scipy,Passed
+Version matches matplotlib,Passed
+Version matches seaborn,Passed
+Version matches scikit-learn,Passed
+Version matches joblib,Passed
+Version matches pyarrow,Passed
+Version matches threadpoolctl,Passed
+Version matches ipython,Passed
+Version matches ipykernel,Passed
+pip check passed,Passed
+Model features match plan,Passed
+Target and metadata excluded from predictors,Passed
+Synthetic duplicate selection invariant to label flip,Passed
+Synthetic repeated vector across boundary removed,Passed
+Synthetic timestamp ties together,Passed
+Exact source schema,Passed
+Dimensions match Day 1,Passed
+All source columns numeric,Passed
+No missing or infinite values,Passed
+Nonnegative elapsed time and amount,Passed
+Binary labels,Passed
+Global class totals match,Passed
+Raw audit matches missing_values,Passed
+Raw audit matches infinite_values,Passed
+Raw audit matches exact_duplicate_extra_rows,Passed
+Raw audit matches exact_duplicate_group_rows,Passed
+Raw audit matches same_serving_predictor_extra_rows,Passed
+Raw audit matches same_serving_predictor_group_rows,Passed
+Raw audit matches conflicting_label_groups,Passed
+Raw audit matches time_min_seconds,Passed
+Raw audit matches time_max_seconds,Passed
+Raw audit matches zero_amount_rows,Passed
+Ordered raw-time boundaries,Passed
+Raw cutoff positions fixed,Passed
+Removed exactly Day 1 repeated-vector extra count,Passed
+Clean IDs unique,Passed
+All original IDs accounted for,Passed
+Excluded IDs disjoint from clean IDs,Passed
+Retained audit IDs match clean data,Passed
+No repeated serving vectors remain,Passed
+No extra exact duplicate rows remain,Passed
+Clean order chronological,Passed
+Retained source predictors preserved exactly,Passed
+Retained time and label values preserved,Passed
+Manifest aligned,Passed
+Earliest IDs independently recomputed without labels,Passed
+Both classes remain globally,Passed
+Global cleaning accounting,Passed
+Exact processed schema,Passed
+29 serving features,Passed
+All cleaned fields nonmissing,Passed
+All numeric fields finite,Passed
+Nonnegative amount and elapsed time retained,Passed
+Nonempty train,Passed
+Unique IDs train,Passed
+Valid chronology train,Passed
+Nonempty validation,Passed
+Unique IDs validation,Passed
+Valid chronology validation,Passed
+Nonempty test,Passed
+Unique IDs test,Passed
+Valid chronology test,Passed
+Split rows reconcile,Passed
+Raw timestamp ties not split,Passed
+Retained timestamp ties not split,Passed
+Source ID overlap zero train/validation,Passed
+Time overlap zero train/validation,Passed
+Source ID overlap zero train/test,Passed
+Time overlap zero train/test,Passed
+Source ID overlap zero validation/test,Passed
+Time overlap zero validation/test,Passed
+Both classes present train,Passed
+Both classes present validation,Passed
+Private path ignored: data/processed/cleaned_transactions.parquet,Passed
+Parquet row count: data/processed/cleaned_transactions.parquet,Passed
+Parquet column names: data/processed/cleaned_transactions.parquet,Passed
+Private path ignored: data/processed/train.parquet,Passed
+Parquet row count: data/processed/train.parquet,Passed
+Parquet column names: data/processed/train.parquet,Passed
+Private path ignored: data/processed/validation.parquet,Passed
+Parquet row count: data/processed/validation.parquet,Passed
+Parquet column names: data/processed/validation.parquet,Passed
+Private path ignored: data/processed/test.parquet,Passed
+Parquet row count: data/processed/test.parquet,Passed
+Parquet column names: data/processed/test.parquet,Passed
+Private path ignored: data/processed/split_manifest.parquet,Passed
+Parquet row count: data/processed/split_manifest.parquet,Passed
+Parquet column names: data/processed/split_manifest.parquet,Passed
+Private path ignored: data/interim/cleaning_audit.parquet,Passed
+Parquet row count: data/interim/cleaning_audit.parquet,Passed
+Parquet column names: data/interim/cleaning_audit.parquet,Passed
+Earlier round-trip value equality train,Passed
+Earlier round-trip value equality validation,Passed
+Six charts saved,Passed
+Documentation/module generated: docs/frozen_split_plan.json,Passed
+Documentation/module generated: docs/day2_data_cleaning.md,Passed
+Documentation/module generated: README.md,Passed
+Documentation/module generated: CHANGELOG.md,Passed
+Documentation/module generated: src/fraud_preprocessing.py,Passed
+Day 2 report 17 created,Passed
+Day 2 report 18 created,Passed
+Day 2 report 19 created,Passed
+Day 2 report 20 created,Passed
+Day 2 report 21 created,Passed
+Day 2 report 22 created,Passed
+Day 2 report 23 created,Passed
+Day 2 report 24 created,Passed
+Day 2 report 25 created,Passed
+Day 2 report 26 created,Passed
+Day 2 report 27 created,Passed
+Day 2 report 28 created,Passed
+Day 2 report 29 created,Passed
+Day 2 report 30 created,Passed
+Day 2 report 31 created,Passed
+Day 2 report 32 created,Passed
+Six local artifacts,Passed
+Local artifact hashes unchanged,Passed
+Original CSV unchanged,Passed
+Committed Day 1 inputs unchanged,Passed
+No fitted model artifacts,Passed
+All checks passed,Passed

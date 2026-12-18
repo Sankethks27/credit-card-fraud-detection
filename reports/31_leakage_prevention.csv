@@ -1,0 +1,11 @@
+control,status
+Raw time only cutoffs frozen before cleaning,Passed
+Same timestamp assigned together,Passed
+Label-independent repeated-vector removal,Passed
+Exact vector non-overlap,Passed
+Time and IDs excluded from model inputs,Passed
+Learned feature transforms,Not performed
+Resampling,Not performed
+Separate test label profile or evaluation,Not performed
+Test row values reopened after save,No
+Original PCA provenance,Unknown benchmark limitation

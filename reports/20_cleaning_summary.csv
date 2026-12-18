@@ -1,0 +1,5 @@
+measure,rows
+raw_rows,284807
+retained_rows,275663
+removed_repeated_vectors,9144
+other_removed_rows,0

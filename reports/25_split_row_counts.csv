@@ -1,0 +1,4 @@
+partition,raw_rows_before_cleaning,retained_rows,removed_rows,retained_share_pct
+train,170882,165619,5263,60.08024290528653
+validation,56963,55583,1380,20.1633879047968
+test,56962,54461,2501,19.756369189916672

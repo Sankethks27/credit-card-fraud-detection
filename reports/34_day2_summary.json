@@ -1,0 +1,696 @@
+{
+    "project": "Credit Card Fraud Detection",
+    "project_version": "0.2.0",
+    "day": 2,
+    "stage": "Data Cleaning and Chronological Splitting",
+    "status": "Completed",
+    "generated_at": "2026-12-18T11:17:28.911971+00:00",
+    "raw_source": {
+        "file": "data/raw/creditcard.csv",
+        "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+        "size_bytes": 150828752,
+        "day1_summary_sha256": "fada744cf4081b87d5ff6d8559619bc1ec37f9f2bb5f5e8191a315f0f56b9040"
+    },
+    "cleaning": {
+        "raw_rows": 284807,
+        "cleaned_rows": 275663,
+        "removed_rows": 9144,
+        "other_removed_rows": 0,
+        "raw_audit": {
+            "missing_values": 0,
+            "infinite_values": 0,
+            "exact_duplicate_extra_rows": 1081,
+            "exact_duplicate_group_rows": 1854,
+            "same_serving_predictor_extra_rows": 9144,
+            "same_serving_predictor_group_rows": 14293,
+            "conflicting_label_groups": 0,
+            "time_min_seconds": 0.0,
+            "time_max_seconds": 172792.0,
+            "zero_amount_rows": 1825
+        },
+        "global_class_impact": [
+            {
+                "class": 0,
+                "raw_rows": 284315,
+                "retained_rows": 275190,
+                "excluded_rows": 9125,
+                "raw_prevalence": 0.9982725143693799,
+                "cleaned_prevalence": 0.9982841367902112
+            },
+            {
+                "class": 1,
+                "raw_rows": 492,
+                "retained_rows": 473,
+                "excluded_rows": 19,
+                "raw_prevalence": 0.001727485630620034,
+                "cleaned_prevalence": 0.0017158632097887638
+            }
+        ],
+        "duplicate_policy": {
+            "predictors": [
+                "V1",
+                "V2",
+                "V3",
+                "V4",
+                "V5",
+                "V6",
+                "V7",
+                "V8",
+                "V9",
+                "V10",
+                "V11",
+                "V12",
+                "V13",
+                "V14",
+                "V15",
+                "V16",
+                "V17",
+                "V18",
+                "V19",
+                "V20",
+                "V21",
+                "V22",
+                "V23",
+                "V24",
+                "V25",
+                "V26",
+                "V27",
+                "V28",
+                "Amount"
+            ],
+            "method": "keep earliest by Time then original row index per identical serving-predictor vector, independent of label",
+            "conflicting_label_groups_audited": true,
+            "limitation": "may remove genuine repeated observations; document excluded rows and class impact"
+        },
+        "source_module": "src/fraud_preprocessing.py",
+        "source_module_sha256": "24667a777449e7fff141cb503497cbc061ce295100cba7972494eee800e8bda1"
+    },
+    "schema": {
+        "source_columns": [
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount",
+            "Class"
+        ],
+        "processed_columns": [
+            "source_row_id",
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount",
+            "Class",
+            "partition"
+        ],
+        "model_features": [
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "target": "Class",
+        "metadata_columns": [
+            "source_row_id",
+            "Time",
+            "partition"
+        ],
+        "columns": [
+            {
+                "column": "source_row_id",
+                "dtype": "int64",
+                "role": "metadata_split_only"
+            },
+            {
+                "column": "Time",
+                "dtype": "float64",
+                "role": "metadata_split_only"
+            },
+            {
+                "column": "V1",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V2",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V3",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V4",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V5",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V6",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V7",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V8",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V9",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V10",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V11",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V12",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V13",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V14",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V15",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V16",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V17",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V18",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V19",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V20",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V21",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V22",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V23",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V24",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V25",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V26",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V27",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "V28",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "Amount",
+                "dtype": "float64",
+                "role": "predictor"
+            },
+            {
+                "column": "Class",
+                "dtype": "int8",
+                "role": "target"
+            },
+            {
+                "column": "partition",
+                "dtype": "str",
+                "role": "metadata_split_only"
+            }
+        ]
+    },
+    "split": {
+        "strategy": "global chronological raw-time quantile positions; same-timestamp rows never separated",
+        "ratios": [
+            0.6,
+            0.2,
+            0.2
+        ],
+        "cutoffs": {
+            "train_end_exclusive": 120396.0,
+            "validation_end_exclusive": 145248.0,
+            "raw_sorted_positions_zero_based": [
+                170884,
+                227845
+            ],
+            "tie_policy": "boundary timestamp belongs to later partition",
+            "ratios": [
+                0.6,
+                0.2,
+                0.2
+            ]
+        },
+        "rows": {
+            "train": 165619,
+            "validation": 55583,
+            "test": 54461
+        },
+        "partition_summary": [
+            {
+                "partition": "train",
+                "raw_rows_before_cleaning": 170882,
+                "retained_rows": 165619,
+                "removed_rows": 5263,
+                "retained_share_pct": 60.08024290528653
+            },
+            {
+                "partition": "validation",
+                "raw_rows_before_cleaning": 56963,
+                "retained_rows": 55583,
+                "removed_rows": 1380,
+                "retained_share_pct": 20.1633879047968
+            },
+            {
+                "partition": "test",
+                "raw_rows_before_cleaning": 56962,
+                "retained_rows": 54461,
+                "removed_rows": 2501,
+                "retained_share_pct": 19.756369189916672
+            }
+        ],
+        "boundary_summary": [
+            {
+                "partition": "train",
+                "min_retained_elapsed_seconds": 0.0,
+                "max_retained_elapsed_seconds": 120395.0,
+                "status": "Passed"
+            },
+            {
+                "partition": "validation",
+                "min_retained_elapsed_seconds": 120396.0,
+                "max_retained_elapsed_seconds": 145247.0,
+                "status": "Passed"
+            },
+            {
+                "partition": "test",
+                "min_retained_elapsed_seconds": 145248.0,
+                "max_retained_elapsed_seconds": 172792.0,
+                "status": "Passed"
+            }
+        ],
+        "overlap_checks": [
+            {
+                "partitions": "train vs validation",
+                "source_id_overlap": 0,
+                "timestamp_overlap": 0,
+                "serving_vector_overlap": 0,
+                "status": "Passed"
+            },
+            {
+                "partitions": "train vs test",
+                "source_id_overlap": 0,
+                "timestamp_overlap": 0,
+                "serving_vector_overlap": 0,
+                "status": "Passed"
+            },
+            {
+                "partitions": "validation vs test",
+                "source_id_overlap": 0,
+                "timestamp_overlap": 0,
+                "serving_vector_overlap": 0,
+                "status": "Passed"
+            }
+        ],
+        "test_reserved_until_day8": true,
+        "frozen_plan_file": "docs/frozen_split_plan.json",
+        "frozen_plan_sha256": "aa33494d8d12f62c1d4571f16fc0026a71276886f4a35b5217beb8073bfdbb94"
+    },
+    "scope": {
+        "raw_source_loaded_for_reconciliation_and_partition_creation": true,
+        "global_class_effect_audited": true,
+        "partition_specific_test_label_statistics": false,
+        "test_value_access_after_creation": false,
+        "test_used_for_fit": false,
+        "test_evaluated": false
+    },
+    "modeling_plan": {
+        "problem_type": "binary imbalanced classification",
+        "positive_class": 1,
+        "target": "Class",
+        "source_predictors": [
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "candidate_model_predictors": [
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "time_column": "Time",
+        "time_usage": "chronological ordering only; not raw model input",
+        "dataset_source": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+        "documented_mirror": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+        "split": {
+            "strategy": "global chronological raw-time quantile positions; same-timestamp rows never separated",
+            "ratios": [
+                0.6,
+                0.2,
+                0.2
+            ],
+            "cutoffs_fixed_using_raw_time_only": true,
+            "cutoffs_not_yet_computed": true,
+            "tie_policy": "boundary timestamp goes to later partition"
+        },
+        "duplicate_policy": {
+            "predictors": [
+                "V1",
+                "V2",
+                "V3",
+                "V4",
+                "V5",
+                "V6",
+                "V7",
+                "V8",
+                "V9",
+                "V10",
+                "V11",
+                "V12",
+                "V13",
+                "V14",
+                "V15",
+                "V16",
+                "V17",
+                "V18",
+                "V19",
+                "V20",
+                "V21",
+                "V22",
+                "V23",
+                "V24",
+                "V25",
+                "V26",
+                "V27",
+                "V28",
+                "Amount"
+            ],
+            "method": "keep earliest by Time then original row index per identical serving-predictor vector, independent of label",
+            "conflicting_label_groups_audited": true,
+            "limitation": "may remove genuine repeated observations; document excluded rows and class impact"
+        },
+        "preprocessing": "fit learned transformations on train only; no full-dataset fitting",
+        "class_imbalance": "compare class weighting and training-fold-only resampling; never resample validation/test",
+        "primary_metric": "average_precision",
+        "secondary_metrics": [
+            "precision",
+            "recall",
+            "f1",
+            "roc_auc",
+            "confusion_matrix",
+            "false_positive_count",
+            "false_negative_count"
+        ],
+        "threshold": "select on validation only; report precision-recall tradeoff; illustrative recall target 0.80, not business requirement",
+        "test_policy": "reserve independent test for Day 8; no test fitting/tuning/threshold selection or post-test refit",
+        "release_policy": "raw, row-level outputs and learned artifacts local pending review; publish source code and safe aggregate reports",
+        "limitations": [
+            "two-day historical dataset",
+            "PCA provenance unavailable",
+            "no raw transaction identifiers or features",
+            "no current-market validation",
+            "no production fraud decisions"
+        ]
+    },
+    "validation": {
+        "total_checks": 143,
+        "passed_checks": 143,
+        "failed_checks": 0
+    },
+    "artifacts": {
+        "reports_generated": 18,
+        "charts_generated": 6,
+        "local_files": [
+            {
+                "file": "data/processed/cleaned_transactions.parquet",
+                "role": "all_partitions_private_not_for_eda",
+                "rows": 275663,
+                "columns": 33,
+                "size_bytes": 72430800,
+                "sha256": "753a60949cee128e0f941321be6f8f518ab37ddd7644fb9af10b0947fecb60ad",
+                "scope": "local_only"
+            },
+            {
+                "file": "data/processed/train.parquet",
+                "role": "train_only",
+                "rows": 165619,
+                "columns": 33,
+                "size_bytes": 46663800,
+                "sha256": "c06d35bee195f0518aa04925cdf6d48ca2a8b4fc4a1724f3c9a00906b222bc3f",
+                "scope": "local_only"
+            },
+            {
+                "file": "data/processed/validation.parquet",
+                "role": "validation_only",
+                "rows": 55583,
+                "columns": 33,
+                "size_bytes": 16199620,
+                "sha256": "8ae184798978a10feb5ddcf8065b37360375f0e87ba00f881fa5d69f3c320a80",
+                "scope": "local_only"
+            },
+            {
+                "file": "data/processed/test.parquet",
+                "role": "holdout_until_day8",
+                "rows": 54461,
+                "columns": 33,
+                "size_bytes": 15872590,
+                "sha256": "da835609b87e764345fd4e7d7d58b09553223e2035f05931a2a087446b958a0e",
+                "scope": "local_only"
+            },
+            {
+                "file": "data/processed/split_manifest.parquet",
+                "role": "source_row_id_time_partition_only",
+                "rows": 275663,
+                "columns": 3,
+                "size_bytes": 2383142,
+                "sha256": "bb798dffc6ef19f9f5891f1b177a14072177145f6abc9802e25b8eb82570ae3a",
+                "scope": "local_only"
+            },
+            {
+                "file": "data/interim/cleaning_audit.parquet",
+                "role": "source_row_id_time_partition_decision_only",
+                "rows": 284807,
+                "columns": 5,
+                "size_bytes": 2479233,
+                "sha256": "862b499c7e6fbe891577c61b20bde1c5ceaf57bc5aa4611c27a94b29212c1308",
+                "scope": "local_only"
+            }
+        ],
+        "module": "src/fraud_preprocessing.py",
+        "split_plan": "docs/frozen_split_plan.json",
+        "day3_handoff": "reports/32_day3_handoff.csv"
+    },
+    "python_version": "3.14.3",
+    "package_versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "scikit-learn": "1.10.0",
+        "joblib": "1.6.0",
+        "pyarrow": "26.0.1",
+        "threadpoolctl": "3.8.0",
+        "ipython": "9.19.1",
+        "ipykernel": "7.4.0"
+    },
+    "raw_data_modified": false,
+    "split_created": true,
+    "features_fitted": false,
+    "resampling_applied": false,
+    "model_trained": false,
+    "test_evaluated": false,
+    "next_stage": "Day 3 \u2014 Training-only Exploratory Data Analysis"
+}

@@ -1,0 +1,4 @@
+partition,min_retained_elapsed_seconds,max_retained_elapsed_seconds,status
+train,0.0,120395.0,Passed
+validation,120396.0,145247.0,Passed
+test,145248.0,172792.0,Passed

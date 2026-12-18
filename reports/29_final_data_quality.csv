@@ -1,0 +1,7 @@
+check,count
+missing_values,0
+infinite_numeric_values,0
+repeated_serving_vectors,0
+negative_time,0
+negative_amount,0
+retained_rows,275663

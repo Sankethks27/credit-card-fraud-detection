@@ -1,0 +1,195 @@
+{
+    "strategy": "global chronological raw-time quantile positions; same-timestamp rows never separated",
+    "raw_time_only": true,
+    "before_cleaning": true,
+    "time_cutoffs": {
+        "train_end_exclusive": 120396.0,
+        "validation_end_exclusive": 145248.0,
+        "raw_sorted_positions_zero_based": [
+            170884,
+            227845
+        ],
+        "tie_policy": "boundary timestamp belongs to later partition",
+        "ratios": [
+            0.6,
+            0.2,
+            0.2
+        ]
+    },
+    "partition_counts": [
+        {
+            "partition": "train",
+            "raw_rows_before_cleaning": 170882,
+            "retained_rows": 165619,
+            "removed_rows": 5263,
+            "retained_share_pct": 60.08024290528653
+        },
+        {
+            "partition": "validation",
+            "raw_rows_before_cleaning": 56963,
+            "retained_rows": 55583,
+            "removed_rows": 1380,
+            "retained_share_pct": 20.1633879047968
+        },
+        {
+            "partition": "test",
+            "raw_rows_before_cleaning": 56962,
+            "retained_rows": 54461,
+            "removed_rows": 2501,
+            "retained_share_pct": 19.756369189916672
+        }
+    ],
+    "boundaries": [
+        {
+            "partition": "train",
+            "min_retained_elapsed_seconds": 0.0,
+            "max_retained_elapsed_seconds": 120395.0,
+            "status": "Passed"
+        },
+        {
+            "partition": "validation",
+            "min_retained_elapsed_seconds": 120396.0,
+            "max_retained_elapsed_seconds": 145247.0,
+            "status": "Passed"
+        },
+        {
+            "partition": "test",
+            "min_retained_elapsed_seconds": 145248.0,
+            "max_retained_elapsed_seconds": 172792.0,
+            "status": "Passed"
+        }
+    ],
+    "source_sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "day1_summary_sha256": "fada744cf4081b87d5ff6d8559619bc1ec37f9f2bb5f5e8191a315f0f56b9040",
+    "model_features": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "Amount"
+    ],
+    "metadata_columns": [
+        "source_row_id",
+        "Time",
+        "partition"
+    ],
+    "target": "Class",
+    "duplicate_policy": {
+        "predictors": [
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "method": "keep earliest by Time then original row index per identical serving-predictor vector, independent of label",
+        "conflicting_label_groups_audited": true,
+        "limitation": "may remove genuine repeated observations; document excluded rows and class impact"
+    },
+    "local_files": [
+        {
+            "file": "data/processed/cleaned_transactions.parquet",
+            "role": "all_partitions_private_not_for_eda",
+            "rows": 275663,
+            "columns": 33,
+            "size_bytes": 72430800,
+            "sha256": "753a60949cee128e0f941321be6f8f518ab37ddd7644fb9af10b0947fecb60ad",
+            "scope": "local_only"
+        },
+        {
+            "file": "data/processed/train.parquet",
+            "role": "train_only",
+            "rows": 165619,
+            "columns": 33,
+            "size_bytes": 46663800,
+            "sha256": "c06d35bee195f0518aa04925cdf6d48ca2a8b4fc4a1724f3c9a00906b222bc3f",
+            "scope": "local_only"
+        },
+        {
+            "file": "data/processed/validation.parquet",
+            "role": "validation_only",
+            "rows": 55583,
+            "columns": 33,
+            "size_bytes": 16199620,
+            "sha256": "8ae184798978a10feb5ddcf8065b37360375f0e87ba00f881fa5d69f3c320a80",
+            "scope": "local_only"
+        },
+        {
+            "file": "data/processed/test.parquet",
+            "role": "holdout_until_day8",
+            "rows": 54461,
+            "columns": 33,
+            "size_bytes": 15872590,
+            "sha256": "da835609b87e764345fd4e7d7d58b09553223e2035f05931a2a087446b958a0e",
+            "scope": "local_only"
+        },
+        {
+            "file": "data/processed/split_manifest.parquet",
+            "role": "source_row_id_time_partition_only",
+            "rows": 275663,
+            "columns": 3,
+            "size_bytes": 2383142,
+            "sha256": "bb798dffc6ef19f9f5891f1b177a14072177145f6abc9802e25b8eb82570ae3a",
+            "scope": "local_only"
+        },
+        {
+            "file": "data/interim/cleaning_audit.parquet",
+            "role": "source_row_id_time_partition_decision_only",
+            "rows": 284807,
+            "columns": 5,
+            "size_bytes": 2479233,
+            "sha256": "862b499c7e6fbe891577c61b20bde1c5ceaf57bc5aa4611c27a94b29212c1308",
+            "scope": "local_only"
+        }
+    ],
+    "test_file": "data/processed/test.parquet",
+    "test_value_access_after_creation": false
+}

@@ -1,0 +1,6 @@
+measure,count,note
+raw_extra_exact_duplicates,1081,"subset, not an additional removal"
+raw_extra_serving_vectors,9144,sole removal policy
+raw_rows_in_serving_vector_groups,14293,includes retained observations
+conflicting_label_groups_global,0,label not used to select row
+retained_extra_serving_vectors,0,unique

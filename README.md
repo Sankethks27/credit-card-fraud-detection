@@ -20,3 +20,20 @@ Worldline and the Machine Learning Group of Université Libre de Bruxelles (ULB)
 
 Raw dataset and future learned model artifacts remain local pending review.
 <!-- /project7-day1 -->
+
+<!-- project7-day2 -->
+## Day 2 — Data Cleaning and Chronological Splitting
+- Reconciled 284,807 source transactions; retained 275,663; removed 9,144 extra repeated serving vectors using the agreed label-independent earliest-row policy.
+- Frozen time cutoffs: 120396 and 145248 seconds, derived from raw Time only.
+
+| Partition | Raw rows | Retained rows | Excluded rows |
+|---|---:|---:|---:|
+| Train | 170,882 | 165,619 | 5,263 |
+| Validation | 56,963 | 55,583 | 1,380 |
+| Test | 56,962 | 54,461 | 2,501 |
+
+
+- No fitted feature transformations, class balancing or holdout evaluation.
+- [Cleaning documentation](docs/day2_data_cleaning.md) · [Frozen split plan](docs/frozen_split_plan.json) · [Day 2 notebook](notebooks/02_data_cleaning_preprocessing.ipynb).
+- Private Parquet outputs excluded from Git.
+<!-- /project7-day2 -->
