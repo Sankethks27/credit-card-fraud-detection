@@ -1,0 +1,6 @@
+measure,count
+exact_duplicate_extra_rows,1081
+rows_in_exact_duplicate_groups,1854
+same_serving_predictors_extra_rows,9144
+rows_in_same_serving_predictor_groups,14293
+same_serving_predictor_groups_with_conflicting_labels,0

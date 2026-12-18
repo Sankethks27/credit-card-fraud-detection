@@ -1,0 +1,7 @@
+topic,status,description
+Raw transaction CSV,Local only,No transaction-level outputs or raw source rows printed
+Raw source fingerprint,Recorded,SHA-256 and aggregate source statistics only
+Dataset rights,Review required before publishing data or learned artifacts,Credit ULB/Worldline and source links; check dataset terms
+Global class counts,Source audit only,Known published counts; not used to choose chronological cutoffs
+Test feature/target relationships,Not examined,No distribution by fraud and time or per-class feature stats
+Production use,Out of scope,Education only; no real customer decisions or financial advice

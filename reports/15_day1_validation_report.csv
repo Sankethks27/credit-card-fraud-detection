@@ -1,0 +1,61 @@
+check,status
+Git repository initialized at the new project root,Passed
+Local/private path ignored: data/raw/creditcard.csv,Passed
+Local/private path ignored: models/final/fraud_pipeline.joblib,Passed
+Local/private path ignored: data/evaluation/test_predictions.parquet,Passed
+Local/private path ignored: .streamlit/secrets.toml,Passed
+Local/private path ignored: .venv/Scripts/python.exe,Passed
+No local data or models tracked,Passed
+Raw CSV not tracked by Git,Passed
+Aggregate reports are not ignored,Passed
+Source file exists and not empty,Passed
+Exact benchmark schema and column order,Passed
+Benchmark row count,Passed
+30 source predictors + target,Passed
+No unnamed or duplicate columns,Passed
+Every source column is numeric,Passed
+Source target has no missing values,Passed
+Binary source labels,Passed
+Benchmark class counts,Passed
+Target finite,Passed
+All benchmark values nonmissing,Passed
+All benchmark numeric values finite,Passed
+Elapsed time and amount nonnegative,Passed
+Nonzero observation span,Passed
+Duplicate accounting,Passed
+Exact duplicates are contained in repeated predictor groups,Passed
+Both classes present and counts reconcile,Passed
+Fraud is a rare event,Passed
+Unlabeled time coverage reconciles,Passed
+Plan excludes target and split key from predictors,Passed
+Split ratios sum to 1,Passed
+Dependency versions recorded,Passed
+Dependency consistency (pip check),Passed
+Five aggregate images generated,Passed
+Documentation/config created: README.md,Passed
+Documentation/config created: CHANGELOG.md,Passed
+Documentation/config created: requirements.txt,Passed
+Documentation/config created: .gitignore,Passed
+Documentation/config created: docs/data_dictionary.md,Passed
+Documentation/config created: docs/dataset_attribution.md,Passed
+Documentation/config created: docs/project_plan.md,Passed
+Documentation/config created: docs/day1_data_understanding.md,Passed
+Documentation/config created: docs/fraud_modeling_plan.json,Passed
+Aggregate report 01 exists,Passed
+Aggregate report 02 exists,Passed
+Aggregate report 03 exists,Passed
+Aggregate report 04 exists,Passed
+Aggregate report 05 exists,Passed
+Aggregate report 06 exists,Passed
+Aggregate report 07 exists,Passed
+Aggregate report 08 exists,Passed
+Aggregate report 09 exists,Passed
+Aggregate report 10 exists,Passed
+Aggregate report 11 exists,Passed
+Aggregate report 12 exists,Passed
+Aggregate report 13 exists,Passed
+Aggregate report 14 exists,Passed
+Raw source unchanged after audit,Passed
+Original row count unchanged,Passed
+No fitted or processed data created by Day 1,Passed
+All checks passed,Passed

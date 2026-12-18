@@ -1,0 +1,8 @@
+decision,value
+Split strategy,60/20/20 chronological raw time; timestamp ties together
+Model input,V1–V28 + Amount; Time for split only
+Duplicate handling,"Earliest per identical serving-predictor vector, label independent; explicitly audit removals"
+Primary metric,Average precision (AP)
+Threshold,"Validation only, illustrate recall target 0.80"
+Class imbalance,Training folds only for resampling/fit
+Final test,"Day 8 only, no post-test tuning"

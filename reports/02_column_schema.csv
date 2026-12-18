@@ -1,0 +1,32 @@
+column,role,meaning,dtype
+Time,chronological split key,elapsed seconds from first transaction,float64
+V1,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V2,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V3,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V4,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V5,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V6,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V7,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V8,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V9,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V10,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V11,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V12,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V13,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V14,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V15,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V16,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V17,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V18,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V19,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V20,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V21,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V22,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V23,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V24,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V25,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V26,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V27,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+V28,candidate predictor,supplied anonymized PCA component; original meaning unavailable,float64
+Amount,candidate predictor,recorded transaction amount,float64
+Class,target,binary fraud label,int64

@@ -1,0 +1,6 @@
+measure,value,note
+source_non_fraud_prevalence,0.9982725143693799,all-negative rule source accuracy only
+source_fraud_prevalence,0.001727485630620034,constant-score AP baseline on this source distribution only
+nonfraud_to_fraud_ratio,577.8760162601626,source class imbalance
+all_negative_rule_fraud_recall,0.0,all 492 fraud labels missed; not a holdout evaluation
+all_negative_rule_false_negatives,492.0,not a holdout evaluation

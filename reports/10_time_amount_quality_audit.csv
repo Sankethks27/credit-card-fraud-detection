@@ -1,0 +1,9 @@
+measure,value
+elapsed_time_min_seconds,0.0
+elapsed_time_max_seconds,172792.0
+elapsed_span_hours,47.99777777777778
+distinct_timestamps,124592.0
+source_time_non_decreasing,1.0
+negative_amount_rows,0.0
+zero_amount_rows,1825.0
+negative_time_rows,0.0
