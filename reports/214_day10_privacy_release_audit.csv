@@ -1,0 +1,7 @@
+item,decision
+Data and serialized models,Ignored; remain local
+Source and aggregate reports,Portfolio documentation only; review before release
+Application endpoint,"Local browser only, not a public website"
+External hosting,Not authorized
+Model redistribution,Not authorized
+Test set,No additional access or scores

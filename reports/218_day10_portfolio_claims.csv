@@ -1,0 +1,7 @@
+claim,value,evidence
+Historical test AP,0.7258476156989693,reports/178_day8_summary.json
+Historical test recall,0.7567567567567568,reports/178_day8_summary.json
+Historical test precision,0.49557522123893805,reports/178_day8_summary.json
+Automated UI scenarios,7,reports/187_day9_streamlit_ui_tests.csv
+Local manually verified,True,reports/200_day9_deployment_status.json
+Cloud deployed,False,reports/200_day9_deployment_status.json

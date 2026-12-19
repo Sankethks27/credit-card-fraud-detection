@@ -1,0 +1,7 @@
+item,status
+Original Python and package pins,Verified
+Day 7 configuration and artifact digests,Verified
+Day 8 receipt and independent aggregates,Verified
+Day 9 app source and local attestation,Verified
+Training and application dependencies,Separate pinned files preserved
+Reproduction boundary,A public clone lacks the private model and data; no new evaluation today

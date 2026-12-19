@@ -1,0 +1,7 @@
+partition,rows,scope
+source,284807,historical aggregate
+removed repeated feature vectors,9144,Day 2 recorded exclusion
+cleaned,275663,historical aggregate
+train,165619,frozen chronological split
+validation,55583,frozen chronological split
+test,54461,frozen chronological split

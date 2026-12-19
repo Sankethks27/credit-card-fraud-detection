@@ -1,0 +1,157 @@
+{
+    "project": "Credit Card Fraud Detection",
+    "project_version": "1.0.0",
+    "day": 10,
+    "stage": "Final project completion and portfolio documentation",
+    "status": "Completed",
+    "progress_percent": 100,
+    "generated_at": "2026-12-19T08:36:12.860216+00:00",
+    "days_completed": 10,
+    "prior_validation_checks": 3693,
+    "validation": {
+        "total_checks": 249,
+        "passed_checks": 249,
+        "failed_checks": 0
+    },
+    "model": {
+        "candidate": "hist_leaves_15",
+        "score_method": "sigmoid_logit",
+        "locked_threshold": 0.1695767562513482,
+        "feature_count": 29,
+        "sha256": "9276f9da35fe9ce81366897cec7d5c44e6d1af4c3493ff867305e08aaa6bd3a7"
+    },
+    "dataset": {
+        "source_rows": 284807,
+        "cleaned_rows": 275663,
+        "excluded_rows": 9144,
+        "split_rows": {
+            "train": 165619,
+            "validation": 55583,
+            "test": 54461
+        }
+    },
+    "independent_test_metrics": {
+        "rows": 54461,
+        "threshold": 0.1695767562513482,
+        "average_precision": 0.7258476156989693,
+        "roc_auc": 0.9789348756335352,
+        "brier_score": 0.0006135065304110681,
+        "accuracy": 0.9986228677402178,
+        "balanced_accuracy": 0.8778543560936413,
+        "precision": 0.49557522123893805,
+        "recall": 0.7567567567567568,
+        "f1": 0.5989304812834224,
+        "specificity": 0.9989519554305257,
+        "mcc": 0.6117681115503298,
+        "true_negative": 54330,
+        "false_positive": 57,
+        "false_negative": 18,
+        "true_positive": 56
+    },
+    "development_validation_metrics": {
+        "rows": 55583,
+        "threshold": 0.1695767562513482,
+        "average_precision": 0.7486225017062949,
+        "roc_auc": 0.9718491289997857,
+        "brier_score": 0.00046601068307997837,
+        "accuracy": 0.9987046399078855,
+        "balanced_accuracy": 0.9029594797063616,
+        "precision": 0.42990654205607476,
+        "recall": 0.8070175438596491,
+        "f1": 0.5609756097560976,
+        "specificity": 0.9989014155530742,
+        "true_negative": 55465,
+        "false_positive": 61,
+        "false_negative": 11,
+        "true_positive": 46
+    },
+    "test_recall_meets_illustrative_target": false,
+    "deployment": {
+        "release_route": "local",
+        "app_built": true,
+        "automated_ui_tests_passed": true,
+        "local_manual_verified": true,
+        "local_url": "http://127.0.0.1:8501/",
+        "verified_at": "2026-12-19T08:20:31.268269+00:00",
+        "cloud_deployed": false,
+        "cloud_authorized": false,
+        "public_model_redistribution_authorized": false,
+        "privacy_and_dataset_terms_review_completed": false,
+        "review_required": true,
+        "status_note": "Local browser verification attested by user; external hosting not authorized"
+    },
+    "scope": {
+        "fit_calls": 0,
+        "test_value_reads": 0,
+        "test_score_calls": 0,
+        "new_model_artifacts": 0,
+        "threshold_changed": false,
+        "model_deserialized": false
+    },
+    "python_version": "3.14.3",
+    "package_versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "scikit-learn": "1.10.0",
+        "joblib": "1.6.0",
+        "pyarrow": "26.0.1",
+        "threadpoolctl": "3.8.0",
+        "ipython": "9.19.1",
+        "ipykernel": "7.4.0",
+        "streamlit": "1.68.0"
+    },
+    "outputs": {
+        "day10_reports": 20,
+        "report_range": "203\u2013222",
+        "figures": [
+            "images/75_day10_final_performance.png",
+            "images/76_day10_alert_outcomes.png"
+        ],
+        "documentation": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/day9_readme_archive.md",
+            "docs/day9_changelog_archive.md",
+            "docs/executive_summary.md",
+            "docs/reproducibility.md",
+            "docs/release_notes.md",
+            "docs/portfolio_summary.md",
+            "docs/project_completion.md"
+        ]
+    },
+    "publication": {
+        "git_commit_and_push": "Manual after notebook",
+        "release_tag": "Optional source-only after review",
+        "external_cloud_deployment": false
+    },
+    "protected_digests": {
+        "app/app.py": "864a90abc8a2f6ddf76f2ce193560397798050895c1ca3cb588d5684b983b55c",
+        "app/app_logic.py": "2d3ae904464aee9ae3f0a13f899342bf2a36708983a7a42e3ee55231804e6da1",
+        "app/assets/dashboard.json": "e628420f7dcc2a595d9d0b3e674770e29d3629ee32357610618d0d13b2989d92",
+        "app/requirements.txt": "2d5a4a858ba1abe7bc9c5c55af0a42bd8dfd04456fdbf5e0c0ee9626407d0e75",
+        ".streamlit/config.toml": "783bced409668a25a712758f3a9aa8660cfa8028545559d9d26b674129a5cb25",
+        "scripts/record_local_verification.py": "1320aa290ad88ea966f67ce5fa02572a8956df26d8399e8ab1fd32cb44409db3",
+        "docs/day9_application_guide.md": "71ce07bef5fd02b9ff8bd3d352622d60531cd4afc41e1821fc73114b40974b8f",
+        "reports/152_day7_locked_configuration.json": "7bc02b68daef0fc19233ec073f6fa1b10dca2c11605287064eb0566f426580c5",
+        "reports/178_day8_summary.json": "6ff5de51c1ce1c2a6b92691c1b32684701549c79d622a8be2b51efff1411cd39",
+        "reports/176_day8_deployment_readiness.json": "fd3d01d5cf55e3084e880e2c7773c2e306708c6edd406041ff7f7815ce031498",
+        "models/final/day7_locked_fraud_model.joblib": "9276f9da35fe9ce81366897cec7d5c44e6d1af4c3493ff867305e08aaa6bd3a7",
+        "src/fraud_inference.py": "3db9b1bbe55591a6d30d02a1f954f7528fa1a8cd296dadb9e600f238f4d5fb20",
+        "docs/model_card.md": "20693d820e97c0cfe16eec4fc5e9b0bdb7cbdddda585f446dbf03502d7b099d8",
+        "requirements.txt": "81f916de3821700edf4a8fa202558e48b0b519e573f93eca87243fef29c55f9c",
+        "data/evaluation_audit/day8_test_access.json": "001a03af073c53a7683b9e070141df3cdca145da9149f0353b18f4a5fe144ce7",
+        "data/evaluation_audit/day8_aggregate_evaluation.json": "1c693d734a3b923b40030ca498c61a92aa7d98c97a16c02a9e9ea7f72370b675",
+        "reports/16_day1_summary.json": "fada744cf4081b87d5ff6d8559619bc1ec37f9f2bb5f5e8191a315f0f56b9040",
+        "reports/34_day2_summary.json": "94cde1a5138f78f2250b9eb188cf20664089de7a5c6a0c2d99726045bd70eb3e",
+        "reports/58_day3_summary.json": "5f1a77a722acc4e1a429ec87ac4ac31f4706d2fd78025b413b6c514e7d1ab894",
+        "reports/82_day4_summary.json": "6a3bf14eaa249d7427b550758c7a89fd66e21a2b941a38bbd7c9ea492141129f",
+        "reports/106_day5_summary.json": "b5fda1fedccecac050bbd2a87f396f4d5af6085e15067997f250b14ccd385f48",
+        "reports/130_day6_summary.json": "41575c64f724e6c65e0774bb9b534d10cc7c1ceac4dfb99c0fc2367d8c6151f1",
+        "reports/154_day7_summary.json": "acad1f722dd259abe6589a785fb4abadb2a57d5e7d01c91741772e2a3b3967ec",
+        "reports/202_day9_summary.json": "be91a6f00dc018c2340a66471ab884ad95032740a68f06656ce5a10af886c884",
+        "reports/200_day9_deployment_status.json": "6c950038f7ce669ed9ce55e62a7ad2a38d8b839fa09944bddf018caaba737119"
+    }
+}

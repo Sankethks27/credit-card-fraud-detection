@@ -1,0 +1,11 @@
+metric,development_validation,independent_test,validation_recorded,source
+average_precision,0.7486225017062949,0.7258476156989693,True,Day 8 recorded aggregates
+roc_auc,0.9718491289997857,0.9789348756335352,True,Day 8 recorded aggregates
+brier_score,0.00046601068307997837,0.0006135065304110681,True,Day 8 recorded aggregates
+accuracy,0.9987046399078855,0.9986228677402178,True,Day 8 recorded aggregates
+balanced_accuracy,0.9029594797063616,0.8778543560936413,True,Day 8 recorded aggregates
+precision,0.42990654205607476,0.49557522123893805,True,Day 8 recorded aggregates
+recall,0.8070175438596491,0.7567567567567568,True,Day 8 recorded aggregates
+f1,0.5609756097560976,0.5989304812834224,True,Day 8 recorded aggregates
+specificity,0.9989014155530742,0.9989519554305257,True,Day 8 recorded aggregates
+mcc,,0.6117681115503298,False,Day 8 recorded aggregates

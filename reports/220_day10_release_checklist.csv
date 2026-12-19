@@ -1,0 +1,8 @@
+item,status
+Prior nine milestones,Complete
+Original lock and independent test preserved,Verified
+Local demo,Verified by user on Day 9
+External cloud deployment,Not authorized; not required
+Private artifacts,Keep ignored
+Git commit and push,Manual after notebook
+Source-only version tag/release,Optional after reviewing Git tree

@@ -1,0 +1,14 @@
+package,version,source
+python,3.14.3,Day 9 environment
+numpy,2.5.5,Day 9 recorded environment
+pandas,3.1.2,Day 9 recorded environment
+scipy,1.18.1,Day 9 recorded environment
+matplotlib,3.11.2,Day 9 recorded environment
+seaborn,0.13.2,Day 9 recorded environment
+scikit-learn,1.10.0,Day 9 recorded environment
+joblib,1.6.0,Day 9 recorded environment
+pyarrow,26.0.1,Day 9 recorded environment
+threadpoolctl,3.8.0,Day 9 recorded environment
+ipython,9.19.1,Day 9 recorded environment
+ipykernel,7.4.0,Day 9 recorded environment
+streamlit,1.68.0,Day 9 recorded environment

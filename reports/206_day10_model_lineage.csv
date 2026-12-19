@@ -1,0 +1,6 @@
+day,stage,model,validation_ap
+4,Baseline reference,logistic_raw_amount,0.6441255986219703
+5,Imbalance reference,logistic_balanced_weight,0.7732179639952345
+6,Development reference,logistic_balanced_weight,0.7732179639952345
+6,Best new ensemble,random_forest_balanced,0.7696237559993798
+7,Locked tuned model,hist_leaves_15,0.7486225017062949

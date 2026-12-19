@@ -1,0 +1,6 @@
+priority,future_work
+High,Prospective temporally appropriate evaluation on a new authorized dataset
+High,Investigate missed fraud and alert burden using development or new data only
+High,"Validate feature availability, privacy, fairness and operational safeguards"
+High,Review dataset and model redistribution permissions before external hosting
+Medium,"Add authorized drift monitoring, reproducibility automation, and independent model review"

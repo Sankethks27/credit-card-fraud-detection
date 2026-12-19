@@ -64,3 +64,8 @@
 - Added automated UI smoke tests, pinned application dependencies, and manual local verification workflow.
 - Preserved frozen model, threshold, source, and historical evaluation; no cloud deployment.
 <!-- DAY9:END -->
+
+## [1.0.0] — Day 10
+- Finalized aggregate performance and alert-outcome figures, executive summary, documentation and release checklist.
+- Preserved locked model, independent evaluation, and local-only deployment status.
+- No new trained artifacts, external hosting or redistribution.

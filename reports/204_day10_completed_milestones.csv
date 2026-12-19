@@ -1,0 +1,10 @@
+day,stage,status,total_checks,passed_checks,failed_checks,summary
+1,Project Setup and Data Understanding,Completed,60,60,0,reports/16_day1_summary.json
+2,Data Cleaning and Chronological Splitting,Completed,143,143,0,reports/34_day2_summary.json
+3,Training-only Exploratory Data Analysis,Completed,251,251,0,reports/58_day3_summary.json
+4,Feature Preprocessing and Baseline Classification,Completed,408,408,0,reports/82_day4_summary.json
+5,Imbalanced Learning and Training-only Resampling,Completed,644,644,0,reports/106_day5_summary.json
+6,Tree Ensembles and Machine Learning Model Comparison,Completed,824,824,0,reports/130_day6_summary.json
+7,"Temporal Hyperparameter Tuning, Calibration Assessment and Threshold Locking",Completed,854,854,0,reports/154_day7_summary.json
+8,Independent Final Test Evaluation and Model Card,Completed,337,337,0,reports/178_day8_summary.json
+9,Local Streamlit application and deployment readiness,Completed,172,172,0,reports/202_day9_summary.json

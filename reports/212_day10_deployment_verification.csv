@@ -1,0 +1,13 @@
+field,value
+release_route,local
+app_built,True
+automated_ui_tests_passed,True
+local_manual_verified,True
+local_url,http://127.0.0.1:8501/
+verified_at,2026-12-19T08:20:31.268269+00:00
+cloud_deployed,False
+cloud_authorized,False
+public_model_redistribution_authorized,False
+privacy_and_dataset_terms_review_completed,False
+review_required,True
+status_note,Local browser verification attested by user; external hosting not authorized

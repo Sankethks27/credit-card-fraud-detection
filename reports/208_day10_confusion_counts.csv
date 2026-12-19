@@ -1,0 +1,5 @@
+outcome,count
+true_negative,54330
+false_positive,57
+false_negative,18
+true_positive,56

@@ -1,0 +1,9 @@
+measure,value,interpretation
+historical alerts,113.0,Model flags at locked threshold
+fraud detected,56.0,True positives
+fraud missed,18.0,False negatives
+false alerts,57.0,False positives
+alert rate,0.002074879271405226,Fraction of evaluated rows flagged
+fraud prevalence,0.0013587704963184664,Fraction of independent rows labelled fraud
+recall gap vs illustrative target,-0.043243243243243246,Negative means target not attained
+AP vs constant-score reference ratio,534.1944188997509,Descriptive ranking comparison; not a financial return
