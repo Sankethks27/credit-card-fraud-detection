@@ -1,0 +1,4 @@
+model,fit_partition,fit_rows,fit_fraud_rows,fit_nonfraud_rows,fit_features,fit_seconds,estimator_count_or_iterations,manually_resampled,validation_fit,test_fit,random_state
+random_forest_balanced,original_train,165619,342,165277,29,19.37420119997114,64,False,False,False,42
+extra_trees_balanced,original_train,165619,342,165277,29,4.46270849998109,96,False,False,False,42
+hist_gradient_boosting_balanced,original_train,165619,342,165277,29,1.4974738999735564,80,False,False,False,42

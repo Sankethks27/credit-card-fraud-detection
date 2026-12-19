@@ -1,0 +1,11 @@
+item,value,instruction
+train,data/processed/train.parquet,Temporal folds inside original train; never fit on external validation/test
+validation,data/processed/validation.parquet,Natural prevalence; model/threshold development only
+test,data/processed/test.parquet,Reserved until Day 8
+day4_pipelines,reports/76_day4_model_artifact_inventory.csv,Verified local only
+day5_pipelines,reports/101_day5_model_artifact_inventory.csv,Verified local only
+day6_pipelines,reports/125_day6_model_artifact_inventory.csv,Verified local only
+day6_fixed_configs,reports/112_day6_model_specifications.csv,Reference fixed candidates
+all_candidate_metrics,reports/118_day6_validation_metrics.csv,AP primary; 0.50 illustrative threshold
+ranking,reports/123_day6_validation_ranking.csv,Provisional only
+day7_protocol,reports/127_day7_experiment_plan.csv,Predeclare grids and temporal folds; lock model/threshold before independent test

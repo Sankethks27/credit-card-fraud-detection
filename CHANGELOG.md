@@ -36,3 +36,10 @@
 - Added 24 reports, ten charts, three private fitted pipelines and Day 6 handoff.
 - Kept validation natural, test unopened, and threshold fixed; no calibration or hyperparameter optimization.
 <!-- /project7-day5 -->
+
+<!-- project7-day6 -->
+## Day 6 — v0.6.0
+- Reproduced six previous baselines and compared class-aware Random Forest, Extra Trees and histogram gradient boosting on original train/natural validation.
+- Added 24 reports, ten charts, three private tree ensemble pipelines and Day 7 handoff.
+- No manual resampling for new trees, tuning, calibration, threshold selection or independent test access.
+<!-- /project7-day6 -->

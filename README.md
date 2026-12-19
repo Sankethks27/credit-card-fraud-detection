@@ -91,3 +91,28 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Validation average precision](images/39_day5_validation_average_precision.png)
 <!-- /project7-day5 -->
+
+<!-- project7-day6 -->
+## Day 6 — Tree Ensembles and Machine Learning Model Comparison
+- Reproduced six verified Day 4/5 pipelines and fitted three additional class-aware tree ensembles using 165,619 original training rows.
+- Fixed Random Forest, Extra Trees and histogram gradient boosting; no scaling, manual resampling or tuning for new trees. Natural validation; independent test unopened.
+- Highest validation AP 0.773218 (logistic_balanced_weight); highest new tree validation AP 0.769624 (random_forest_balanced). Provisional development comparisons only.
+
+| Model | AP | ROC-AUC | Precision | Recall | F1 | FP | FN |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| logistic_balanced_weight | 0.773218 | 0.970619 | 0.026221 | 0.894737 | 0.050949 | 1894 | 6 |
+| random_forest_balanced | 0.769624 | 0.955565 | 0.933333 | 0.736842 | 0.823529 | 3 | 15 |
+| hist_gradient_boosting_balanced | 0.762251 | 0.978269 | 0.225490 | 0.807018 | 0.352490 | 158 | 11 |
+| extra_trees_balanced | 0.749868 | 0.965265 | 0.594595 | 0.771930 | 0.671756 | 30 | 13 |
+| logistic_random_oversampling | 0.725011 | 0.970174 | 0.237113 | 0.807018 | 0.366534 | 148 | 11 |
+| logistic_raw_amount | 0.644126 | 0.967975 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| logistic_log_amount | 0.621655 | 0.967625 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| logistic_random_undersampling | 0.257178 | 0.977711 | 0.134454 | 0.842105 | 0.231884 | 309 | 9 |
+| dummy_prior | 0.001025 | 0.500000 | 0.000000 | 0.000000 | 0.000000 | 0 | 57 |
+
+[Day 6 notebook](notebooks/06_machine_learning_models.ipynb) · [Model comparison findings](docs/day6_machine_learning_models.md).
+
+![Validation precision recall comparison](images/46_day6_validation_precision_recall.png)
+
+![Validation AP ranking](images/48_day6_validation_average_precision.png)
+<!-- /project7-day6 -->

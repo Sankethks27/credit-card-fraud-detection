@@ -1,0 +1,4 @@
+model,class_weight,weight_basis,fit_fraud_prevalence,manual_resampling,full_train_nonfraud_weight_reference,full_train_fraud_weight_reference,note
+random_forest_balanced,balanced_subsample,training bootstrap per tree,0.0020649804672169254,False,0.5010346267175712,242.1330409356725,Reference weights only; bootstrap-specific weights vary
+extra_trees_balanced,balanced,original training labels,0.0020649804672169254,False,0.5010346267175712,242.1330409356725,Balanced weights from training labels
+hist_gradient_boosting_balanced,balanced,original training labels,0.0020649804672169254,False,0.5010346267175712,242.1330409356725,Balanced weights from training labels

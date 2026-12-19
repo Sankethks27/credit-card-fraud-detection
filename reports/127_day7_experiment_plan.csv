@@ -1,0 +1,5 @@
+stage,instruction,fit_scope,test_usage
+temporal_training_folds,Use forward chronological splits inside original train; prevent same-time rows crossing; rebuild fit transforms/weights/sampling within fold,train_fold_only,none
+compact_hyperparameter_search,Predeclare small grids on logistic and tree candidates; use mean temporal AP; keep original external validation separate,train_fold_only,none
+calibration_assessment,Assess calibration using development data and avoid assuming scores are calibrated probabilities,training/development protocol only,none
+threshold_lock,Use validation only for declared precision-recall tradeoff; report illustrative recall target 0.80 and lock threshold before Day 8,validation decision only,none

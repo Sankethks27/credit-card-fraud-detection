@@ -1,0 +1,9 @@
+finding,value,interpretation
+Day 5 leading reference,logistic_balanced_weight,Reproduced previous validation ranking
+Day 5 validation AP reference,0.7732179639952345,Development only
+Best overall validation AP model,logistic_balanced_weight,Provisional reference; no final model selected
+Best overall validation AP,0.7732179639952345,Not independent test performance
+Best new tree ensemble,random_forest_balanced,Compare with Day 5 imbalance strategies
+Best new tree validation AP,0.7696237559993798,No hyperparameter tuning performed
+Threshold,0.5,Illustrative; weighted scores uncalibrated
+Test access,False,Reserved until Day 8

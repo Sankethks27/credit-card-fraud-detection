@@ -1,0 +1,4 @@
+model,estimator_count_or_iterations,configured_max_leaf_nodes,configured_max_depth,structure_exported
+random_forest_balanced,64,,10.0,False
+extra_trees_balanced,96,,12.0,False
+hist_gradient_boosting_balanced,80,15.0,,False
