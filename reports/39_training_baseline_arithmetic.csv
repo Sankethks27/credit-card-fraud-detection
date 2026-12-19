@@ -1,0 +1,8 @@
+metric,value
+fraud_prevalence,0.0020649804672169254
+nonfraud_to_fraud_ratio,483.266081871345
+always_nonfraud_accuracy,0.9979350195327831
+always_nonfraud_fraud_recall,0.0
+always_nonfraud_fraud_precision_zero_division_0,0.0
+always_nonfraud_fraud_f1,0.0
+constant_score_average_precision,0.0020649804672169254

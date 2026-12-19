@@ -1,0 +1,7 @@
+check,observed,expected,status
+Missing cells,0,0,Passed
+Duplicate serving vectors,0,0,Passed
+Nonfinite predictor cells,0,0,Passed
+Rows outside training time,0,0,Passed
+Invalid amount,0,0,Passed
+Unexpected class,0,0,Passed

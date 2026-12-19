@@ -1,0 +1,2 @@
+partition,minimum_seconds,maximum_seconds,train_end_exclusive,bin_width_hours,time_is_predictor
+train,0.0,120395.0,120396,6,False

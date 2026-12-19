@@ -1,0 +1,9 @@
+finding,value,interpretation
+Training rows,165619,Frozen chronological training sample
+Training fraud prevalence,0.0020649805,"Rare positive class; use AP, precision and recall"
+Always non-fraud accuracy,0.9979350195,Accuracy alone can mask missed fraud
+Constant-score AP,0.0020649805,Prevalence-level ranking reference; not holdout performance
+Largest absolute rank-biserial association,V14,Descriptive; retain all locked predictors
+High absolute correlation pairs,0,Audit only; no automatic removal
+Amount zero count,1096,Valid observed zero amounts; retain
+Test usage,None,Independent test remains reserved until Day 8

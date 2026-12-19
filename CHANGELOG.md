@@ -15,3 +15,10 @@
 - Saved six private Parquet files, 18 reports, six charts and Day 3 handoff.
 - No model fitting, resampling or test evaluation.
 <!-- /project7-day2 -->
+
+<!-- project7-day3 -->
+## Day 3 — v0.3.0
+- Verified frozen training artifact and Day 2 handoff; completed training-only aggregate analysis.
+- Added 24 reports and 12 figures, documented findings and Day 4 feature handoff.
+- No feature removal, resampling, fitting or test evaluation.
+<!-- /project7-day3 -->

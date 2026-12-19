@@ -1,0 +1,34 @@
+column,role,day4_action
+V1,predictor,Retain; candidate preprocessing fitted only on training
+V2,predictor,Retain; candidate preprocessing fitted only on training
+V3,predictor,Retain; candidate preprocessing fitted only on training
+V4,predictor,Retain; candidate preprocessing fitted only on training
+V5,predictor,Retain; candidate preprocessing fitted only on training
+V6,predictor,Retain; candidate preprocessing fitted only on training
+V7,predictor,Retain; candidate preprocessing fitted only on training
+V8,predictor,Retain; candidate preprocessing fitted only on training
+V9,predictor,Retain; candidate preprocessing fitted only on training
+V10,predictor,Retain; candidate preprocessing fitted only on training
+V11,predictor,Retain; candidate preprocessing fitted only on training
+V12,predictor,Retain; candidate preprocessing fitted only on training
+V13,predictor,Retain; candidate preprocessing fitted only on training
+V14,predictor,Retain; candidate preprocessing fitted only on training
+V15,predictor,Retain; candidate preprocessing fitted only on training
+V16,predictor,Retain; candidate preprocessing fitted only on training
+V17,predictor,Retain; candidate preprocessing fitted only on training
+V18,predictor,Retain; candidate preprocessing fitted only on training
+V19,predictor,Retain; candidate preprocessing fitted only on training
+V20,predictor,Retain; candidate preprocessing fitted only on training
+V21,predictor,Retain; candidate preprocessing fitted only on training
+V22,predictor,Retain; candidate preprocessing fitted only on training
+V23,predictor,Retain; candidate preprocessing fitted only on training
+V24,predictor,Retain; candidate preprocessing fitted only on training
+V25,predictor,Retain; candidate preprocessing fitted only on training
+V26,predictor,Retain; candidate preprocessing fitted only on training
+V27,predictor,Retain; candidate preprocessing fitted only on training
+V28,predictor,Retain; candidate preprocessing fitted only on training
+Amount,predictor,Retain; compare predeclared scaling/log1p within training-only pipeline
+source_row_id,metadata,Never pass to estimator
+Time,metadata,Never pass to estimator
+partition,metadata,Never pass to estimator
+Class,target,Binary 0/1; never include in X

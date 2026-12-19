@@ -37,3 +37,15 @@ Raw dataset and future learned model artifacts remain local pending review.
 - [Cleaning documentation](docs/day2_data_cleaning.md) · [Frozen split plan](docs/frozen_split_plan.json) · [Day 2 notebook](notebooks/02_data_cleaning_preprocessing.ipynb).
 - Private Parquet outputs excluded from Git.
 <!-- /project7-day2 -->
+
+<!-- project7-day3 -->
+## Day 3 — Training-only Exploratory Data Analysis
+- Analyzed 165,619 training transactions (342 fraud; 0.2065%); validation and test not loaded.
+- Always-non-fraud accuracy reference: 99.7935%, zero fraud recall; constant-score AP: 0.002065.
+- Analyzed amount, time, correlations, rank-based separation and descriptive IQR flags. All 29 predictors retained; no model fitting or resampling.
+- [Day 3 notebook](notebooks/03_exploratory_data_analysis.ipynb) · [EDA findings](docs/day3_eda_findings.md).
+
+![Training imbalance](images/12_training_class_distribution.png)
+
+![Training target associations](images/19_training_target_associations.png)
+<!-- /project7-day3 -->

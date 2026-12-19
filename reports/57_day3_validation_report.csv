@@ -1,0 +1,252 @@
+check,status
+Required reports/16_day1_summary.json,Passed
+Committed reports/16_day1_summary.json,Passed
+Unchanged from HEAD reports/16_day1_summary.json,Passed
+Required reports/34_day2_summary.json,Passed
+Committed reports/34_day2_summary.json,Passed
+Unchanged from HEAD reports/34_day2_summary.json,Passed
+Required docs/fraud_modeling_plan.json,Passed
+Committed docs/fraud_modeling_plan.json,Passed
+Unchanged from HEAD docs/fraud_modeling_plan.json,Passed
+Required docs/frozen_split_plan.json,Passed
+Committed docs/frozen_split_plan.json,Passed
+Unchanged from HEAD docs/frozen_split_plan.json,Passed
+Required src/fraud_preprocessing.py,Passed
+Committed src/fraud_preprocessing.py,Passed
+Unchanged from HEAD src/fraud_preprocessing.py,Passed
+Required requirements.txt,Passed
+Committed requirements.txt,Passed
+Unchanged from HEAD requirements.txt,Passed
+Required .gitignore,Passed
+Committed .gitignore,Passed
+Unchanged from HEAD .gitignore,Passed
+Required notebooks/02_data_cleaning_preprocessing.ipynb,Passed
+Committed notebooks/02_data_cleaning_preprocessing.ipynb,Passed
+Unchanged from HEAD notebooks/02_data_cleaning_preprocessing.ipynb,Passed
+Day 1 completed,Passed
+Day 2 completed,Passed
+Day 2 validation passed,Passed
+Day 1 summary fingerprint,Passed
+Frozen plan fingerprint,Passed
+Preprocessing module fingerprint,Passed
+Source identity agreement,Passed
+Cutoffs unchanged,Passed
+Other partitions reserved,Passed
+Locked predictor order,Passed
+Metadata excluded,Passed
+Target,Passed
+Python version matches Day 2,Passed
+Runtime version numpy,Passed
+Runtime version pandas,Passed
+Runtime version scipy,Passed
+Runtime version matplotlib,Passed
+Runtime version seaborn,Passed
+Runtime version scikit-learn,Passed
+Runtime version joblib,Passed
+Runtime version pyarrow,Passed
+Runtime version threadpoolctl,Passed
+Runtime version ipython,Passed
+Runtime version ipykernel,Passed
+Git repository available,Passed
+Frozen inventory agreement,Passed
+Private file exists data/processed/cleaned_transactions.parquet,Passed
+Private file ignored data/processed/cleaned_transactions.parquet,Passed
+Private file not tracked data/processed/cleaned_transactions.parquet,Passed
+Private file exists data/processed/train.parquet,Passed
+Private file ignored data/processed/train.parquet,Passed
+Private file not tracked data/processed/train.parquet,Passed
+Private file exists data/processed/validation.parquet,Passed
+Private file ignored data/processed/validation.parquet,Passed
+Private file not tracked data/processed/validation.parquet,Passed
+Private file exists data/processed/test.parquet,Passed
+Private file ignored data/processed/test.parquet,Passed
+Private file not tracked data/processed/test.parquet,Passed
+Private file exists data/processed/split_manifest.parquet,Passed
+Private file ignored data/processed/split_manifest.parquet,Passed
+Private file not tracked data/processed/split_manifest.parquet,Passed
+Private file exists data/interim/cleaning_audit.parquet,Passed
+Private file ignored data/interim/cleaning_audit.parquet,Passed
+Private file not tracked data/interim/cleaning_audit.parquet,Passed
+Raw source ignored,Passed
+Raw source not tracked,Passed
+Training file size,Passed
+Training fingerprint,Passed
+Training columns in frozen order,Passed
+Training row count,Passed
+Training column count,Passed
+Only train partition,Passed
+Both classes,Passed
+Unique source identifiers,Passed
+No duplicate serving vectors,Passed
+No missing cells,Passed
+Finite numeric values,Passed
+Nonnegative amount,Passed
+Nonnegative elapsed time,Passed
+Strict training boundary,Passed
+Integer source IDs,Passed
+Source ID range,Passed
+Class counts reconcile,Passed
+Expected schema source_row_id,Passed
+Expected schema Time,Passed
+Expected schema V1,Passed
+Expected schema V2,Passed
+Expected schema V3,Passed
+Expected schema V4,Passed
+Expected schema V5,Passed
+Expected schema V6,Passed
+Expected schema V7,Passed
+Expected schema V8,Passed
+Expected schema V9,Passed
+Expected schema V10,Passed
+Expected schema V11,Passed
+Expected schema V12,Passed
+Expected schema V13,Passed
+Expected schema V14,Passed
+Expected schema V15,Passed
+Expected schema V16,Passed
+Expected schema V17,Passed
+Expected schema V18,Passed
+Expected schema V19,Passed
+Expected schema V20,Passed
+Expected schema V21,Passed
+Expected schema V22,Passed
+Expected schema V23,Passed
+Expected schema V24,Passed
+Expected schema V25,Passed
+Expected schema V26,Passed
+Expected schema V27,Passed
+Expected schema V28,Passed
+Expected schema Amount,Passed
+Expected schema Class,Passed
+Expected schema partition,Passed
+Constant-score AP equals prevalence,Passed
+Class percentages sum to 100,Passed
+All feature profiles,Passed
+All class feature profiles,Passed
+Amount totals reconcile,Passed
+Band assignment complete Amount,Passed
+Band counts reconcile Amount,Passed
+Band assignment complete Time,Passed
+Band counts reconcile Time,Passed
+pearson shape and labels,Passed
+pearson symmetric,Passed
+pearson bounds,Passed
+spearman shape and labels,Passed
+spearman symmetric,Passed
+spearman bounds,Passed
+Rank-biserial bounds V1,Passed
+Rank-biserial bounds V2,Passed
+Rank-biserial bounds V3,Passed
+Rank-biserial bounds V4,Passed
+Rank-biserial bounds V5,Passed
+Rank-biserial bounds V6,Passed
+Rank-biserial bounds V7,Passed
+Rank-biserial bounds V8,Passed
+Rank-biserial bounds V9,Passed
+Rank-biserial bounds V10,Passed
+Rank-biserial bounds V11,Passed
+Rank-biserial bounds V12,Passed
+Rank-biserial bounds V13,Passed
+Rank-biserial bounds V14,Passed
+Rank-biserial bounds V15,Passed
+Rank-biserial bounds V16,Passed
+Rank-biserial bounds V17,Passed
+Rank-biserial bounds V18,Passed
+Rank-biserial bounds V19,Passed
+Rank-biserial bounds V20,Passed
+Rank-biserial bounds V21,Passed
+Rank-biserial bounds V22,Passed
+Rank-biserial bounds V23,Passed
+Rank-biserial bounds V24,Passed
+Rank-biserial bounds V25,Passed
+Rank-biserial bounds V26,Passed
+Rank-biserial bounds V27,Passed
+Rank-biserial bounds V28,Passed
+Rank-biserial bounds Amount,Passed
+All quality checks passed,Passed
+All outlier profiles,Passed
+No record or predictor removed,Passed
+Exactly one data file loaded,Passed
+Training bytes unchanged,Passed
+Frozen plan unchanged,Passed
+22 analytic reports,Passed
+12 chart outputs,Passed
+Report numbering,Passed
+Chart numbering,Passed
+Nonempty artifact reports/35_day3_input_inventory.csv,Passed
+Public artifact not ignored reports/35_day3_input_inventory.csv,Passed
+Nonempty artifact reports/36_training_data_overview.csv,Passed
+Public artifact not ignored reports/36_training_data_overview.csv,Passed
+Nonempty artifact reports/37_training_schema_validation.csv,Passed
+Public artifact not ignored reports/37_training_schema_validation.csv,Passed
+Nonempty artifact reports/38_training_class_distribution.csv,Passed
+Public artifact not ignored reports/38_training_class_distribution.csv,Passed
+Nonempty artifact reports/39_training_baseline_arithmetic.csv,Passed
+Public artifact not ignored reports/39_training_baseline_arithmetic.csv,Passed
+Nonempty artifact reports/40_training_feature_profile.csv,Passed
+Public artifact not ignored reports/40_training_feature_profile.csv,Passed
+Nonempty artifact reports/41_training_feature_by_class.csv,Passed
+Public artifact not ignored reports/41_training_feature_by_class.csv,Passed
+Nonempty artifact reports/42_training_amount_summary.csv,Passed
+Public artifact not ignored reports/42_training_amount_summary.csv,Passed
+Nonempty artifact reports/43_training_amount_band_distribution.csv,Passed
+Public artifact not ignored reports/43_training_amount_band_distribution.csv,Passed
+Nonempty artifact reports/44_training_time_coverage.csv,Passed
+Public artifact not ignored reports/44_training_time_coverage.csv,Passed
+Nonempty artifact reports/45_training_time_band_class_summary.csv,Passed
+Public artifact not ignored reports/45_training_time_band_class_summary.csv,Passed
+Nonempty artifact reports/46_training_pearson_correlation.csv,Passed
+Public artifact not ignored reports/46_training_pearson_correlation.csv,Passed
+Nonempty artifact reports/47_training_spearman_correlation.csv,Passed
+Public artifact not ignored reports/47_training_spearman_correlation.csv,Passed
+Nonempty artifact reports/48_training_target_association.csv,Passed
+Public artifact not ignored reports/48_training_target_association.csv,Passed
+Nonempty artifact reports/49_training_feature_separation.csv,Passed
+Public artifact not ignored reports/49_training_feature_separation.csv,Passed
+Nonempty artifact reports/50_training_high_correlation_pairs.csv,Passed
+Public artifact not ignored reports/50_training_high_correlation_pairs.csv,Passed
+Nonempty artifact reports/51_training_outlier_audit.csv,Passed
+Public artifact not ignored reports/51_training_outlier_audit.csv,Passed
+Nonempty artifact reports/52_training_zero_constant_audit.csv,Passed
+Public artifact not ignored reports/52_training_zero_constant_audit.csv,Passed
+Nonempty artifact reports/53_training_quality_report.csv,Passed
+Public artifact not ignored reports/53_training_quality_report.csv,Passed
+Nonempty artifact reports/54_training_eda_findings.csv,Passed
+Public artifact not ignored reports/54_training_eda_findings.csv,Passed
+Nonempty artifact reports/55_day4_feature_plan.csv,Passed
+Public artifact not ignored reports/55_day4_feature_plan.csv,Passed
+Nonempty artifact reports/56_day4_handoff.csv,Passed
+Public artifact not ignored reports/56_day4_handoff.csv,Passed
+Nonempty artifact images/12_training_class_distribution.png,Passed
+Public artifact not ignored images/12_training_class_distribution.png,Passed
+Nonempty artifact images/13_training_amount_distribution.png,Passed
+Public artifact not ignored images/13_training_amount_distribution.png,Passed
+Nonempty artifact images/14_training_amount_by_class.png,Passed
+Public artifact not ignored images/14_training_amount_by_class.png,Passed
+Nonempty artifact images/15_training_time_coverage.png,Passed
+Public artifact not ignored images/15_training_time_coverage.png,Passed
+Nonempty artifact images/16_training_fraud_rate_by_time_band.png,Passed
+Public artifact not ignored images/16_training_fraud_rate_by_time_band.png,Passed
+Nonempty artifact images/17_training_pearson_heatmap.png,Passed
+Public artifact not ignored images/17_training_pearson_heatmap.png,Passed
+Nonempty artifact images/18_training_spearman_heatmap.png,Passed
+Public artifact not ignored images/18_training_spearman_heatmap.png,Passed
+Nonempty artifact images/19_training_target_associations.png,Passed
+Public artifact not ignored images/19_training_target_associations.png,Passed
+Nonempty artifact images/20_training_feature_separation.png,Passed
+Public artifact not ignored images/20_training_feature_separation.png,Passed
+Nonempty artifact images/21_training_feature_distribution.png,Passed
+Public artifact not ignored images/21_training_feature_distribution.png,Passed
+Nonempty artifact images/22_training_outlier_audit.png,Passed
+Public artifact not ignored images/22_training_outlier_audit.png,Passed
+Nonempty artifact images/23_training_quality_summary.png,Passed
+Public artifact not ignored images/23_training_quality_summary.png,Passed
+Nonempty artifact docs/day3_eda_findings.md,Passed
+Public artifact not ignored docs/day3_eda_findings.md,Passed
+Nonempty artifact README.md,Passed
+Public artifact not ignored README.md,Passed
+Nonempty artifact CHANGELOG.md,Passed
+Public artifact not ignored CHANGELOG.md,Passed
+Final artifact not ignored reports/57_day3_validation_report.csv,Passed
+Final artifact not ignored reports/58_day3_summary.json,Passed
+All validations passed,Passed
