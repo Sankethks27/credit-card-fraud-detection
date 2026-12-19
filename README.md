@@ -49,3 +49,23 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Training target associations](images/19_training_target_associations.png)
 <!-- /project7-day3 -->
+
+<!-- project7-day4 -->
+## Day 4 — Feature Preprocessing and Baseline Classification
+- Fitted three fixed pipelines using 165,619 training records; compared on 55,583 development validation records.
+- All 29 frozen predictors retained; train-only preprocessing verified. No balancing or tuning.
+- Constant-score validation AP 0.001025; highest validation AP 0.644126 (logistic_raw_amount), a provisional reference.
+- All classifications use a fixed illustrative 0.50 threshold; test remains reserved until Day 8.
+
+| Model | AP | ROC-AUC | Precision | Recall | F1 | FP | FN |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| logistic_raw_amount | 0.644126 | 0.967975 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| logistic_log_amount | 0.621655 | 0.967625 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| dummy_prior | 0.001025 | 0.500000 | 0.000000 | 0.000000 | 0.000000 | 0 | 57 |
+
+[Day 4 notebook](notebooks/04_feature_engineering_baseline_models.ipynb) · [Baseline findings](docs/day4_baseline_modeling.md).
+
+![Validation precision recall curves](images/26_validation_precision_recall_curve.png)
+
+![Validation average precision](images/28_validation_average_precision.png)
+<!-- /project7-day4 -->

@@ -1,0 +1,4 @@
+model,family,preprocessing,strategy,class_weight,resampling,random_state,threshold,fit_scope
+dummy_prior,DummyClassifier,none; ignores features,prior,none,none,42,0.5,train_only
+logistic_raw_amount,LogisticRegression,standardize V1–V28 and raw Amount,"fixed C=1.0, lbfgs, max_iter=1000, tol=1e-4",none,none,42,0.5,train_only
+logistic_log_amount,LogisticRegression,standardize V1–V28; log1p then standardize Amount,"fixed C=1.0, lbfgs, max_iter=1000, tol=1e-4",none,none,42,0.5,train_only

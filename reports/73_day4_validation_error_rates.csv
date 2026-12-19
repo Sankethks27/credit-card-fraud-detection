@@ -1,0 +1,4 @@
+model,threshold,false_positive,false_negative,true_positive,true_negative,false_positive_rate,false_negative_rate
+dummy_prior,0.5,0,57,0,55526,0.0,1.0
+logistic_raw_amount,0.5,15,30,27,55511,0.0002701437164571552,0.5263157894736842
+logistic_log_amount,0.5,15,30,27,55511,0.0002701437164571552,0.5263157894736842

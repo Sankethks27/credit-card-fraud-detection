@@ -1,0 +1,5 @@
+model,transformer,training_rows,sample_count_matches,mean_matches_training,variance_matches_training
+logistic_raw_amount,pca,165619,True,True,True
+logistic_raw_amount,amount,165619,True,True,True
+logistic_log_amount,pca,165619,True,True,True
+logistic_log_amount,amount,165619,True,True,True

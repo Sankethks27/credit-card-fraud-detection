@@ -1,0 +1,9 @@
+item,value,instruction
+train,data/processed/train.parquet,Fit only on training
+validation,data/processed/validation.parquet,Natural distribution; development evaluation only
+test,data/processed/test.parquet,Do not open until Day 8
+baseline_metrics,reports/70_day4_validation_metrics.csv,"Compare AP, ROC-AUC, precision, recall, F1 and confusion counts"
+baseline_ranking,reports/75_day4_validation_ranking.csv,Provisional validation comparison only
+baseline_models,reports/76_day4_model_artifact_inventory.csv,Local only; verify checksums before trusted reload
+feature_contract,reports/63_day4_feature_contract.csv,"29 ordered predictors, metadata excluded"
+day5_plan,reports/79_day5_experiment_plan.csv,Train-fold-only weights/sampling; no test access

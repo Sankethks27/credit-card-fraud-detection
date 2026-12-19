@@ -1,0 +1,3 @@
+model,partition,rows,columns,all_finite,maximum_absolute_feature_mean,mean_feature_standard_deviation,mean_amount_standard_deviation,fit_calls_on_partition
+logistic_raw_amount,train,165619,29,True,5.4914877023344435e-17,1.0,1.0,1
+logistic_log_amount,train,165619,29,True,1.7023611877236775e-16,1.0,1.0,1

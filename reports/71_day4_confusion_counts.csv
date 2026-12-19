@@ -1,0 +1,7 @@
+model,partition,threshold,true_negative,false_positive,false_negative,true_positive
+dummy_prior,train,0.5,165277,0,342,0
+dummy_prior,validation,0.5,55526,0,57,0
+logistic_raw_amount,train,0.5,165235,42,137,205
+logistic_raw_amount,validation,0.5,55511,15,30,27
+logistic_log_amount,train,0.5,165235,42,137,205
+logistic_log_amount,validation,0.5,55511,15,30,27

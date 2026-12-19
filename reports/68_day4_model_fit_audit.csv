@@ -1,0 +1,4 @@
+model,fit_partition,fit_rows,fit_features,fit_seconds,iterations,convergence_warning,class_weight,resampling
+dummy_prior,train,165619,29,0.09057379991281778,,False,none,False
+logistic_raw_amount,train,165619,29,0.4286498000146821,20.0,False,none,False
+logistic_log_amount,train,165619,29,0.34338440001010895,18.0,False,none,False

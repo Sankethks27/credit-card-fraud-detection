@@ -1,0 +1,409 @@
+check,status
+Required reports/16_day1_summary.json,Passed
+Committed reports/16_day1_summary.json,Passed
+Unchanged from HEAD reports/16_day1_summary.json,Passed
+Required reports/34_day2_summary.json,Passed
+Committed reports/34_day2_summary.json,Passed
+Unchanged from HEAD reports/34_day2_summary.json,Passed
+Required reports/58_day3_summary.json,Passed
+Committed reports/58_day3_summary.json,Passed
+Unchanged from HEAD reports/58_day3_summary.json,Passed
+Required docs/frozen_split_plan.json,Passed
+Committed docs/frozen_split_plan.json,Passed
+Unchanged from HEAD docs/frozen_split_plan.json,Passed
+Required docs/fraud_modeling_plan.json,Passed
+Committed docs/fraud_modeling_plan.json,Passed
+Unchanged from HEAD docs/fraud_modeling_plan.json,Passed
+Required src/fraud_preprocessing.py,Passed
+Committed src/fraud_preprocessing.py,Passed
+Unchanged from HEAD src/fraud_preprocessing.py,Passed
+Required reports/55_day4_feature_plan.csv,Passed
+Committed reports/55_day4_feature_plan.csv,Passed
+Unchanged from HEAD reports/55_day4_feature_plan.csv,Passed
+Required reports/56_day4_handoff.csv,Passed
+Committed reports/56_day4_handoff.csv,Passed
+Unchanged from HEAD reports/56_day4_handoff.csv,Passed
+Required notebooks/03_exploratory_data_analysis.ipynb,Passed
+Committed notebooks/03_exploratory_data_analysis.ipynb,Passed
+Unchanged from HEAD notebooks/03_exploratory_data_analysis.ipynb,Passed
+Required requirements.txt,Passed
+Committed requirements.txt,Passed
+Unchanged from HEAD requirements.txt,Passed
+Required .gitignore,Passed
+Committed .gitignore,Passed
+Unchanged from HEAD .gitignore,Passed
+Day 1 completed,Passed
+Day 1 checks passed,Passed
+Day 2 completed,Passed
+Day 2 checks passed,Passed
+Day 3 completed,Passed
+Day 3 checks passed,Passed
+Day 3 references Day 2,Passed
+Day 2 references Day 1,Passed
+Frozen plan unchanged,Passed
+Preprocessing module unchanged,Passed
+Source identity agreement,Passed
+Day 3 train-only,Passed
+Test reservation maintained,Passed
+Predictor contract,Passed
+Metadata contract,Passed
+Class target,Passed
+Primary metric,Passed
+Frozen cutoffs unchanged,Passed
+Python version,Passed
+Package version numpy,Passed
+Package version pandas,Passed
+Package version scipy,Passed
+Package version matplotlib,Passed
+Package version seaborn,Passed
+Package version scikit-learn,Passed
+Package version joblib,Passed
+Package version pyarrow,Passed
+Package version threadpoolctl,Passed
+Package version ipython,Passed
+Package version ipykernel,Passed
+Frozen artifact manifest,Passed
+Raw ignored,Passed
+Raw untracked,Passed
+Private file exists data/processed/cleaned_transactions.parquet,Passed
+Private file ignored data/processed/cleaned_transactions.parquet,Passed
+Private file not tracked data/processed/cleaned_transactions.parquet,Passed
+Private file exists data/processed/train.parquet,Passed
+Private file ignored data/processed/train.parquet,Passed
+Private file not tracked data/processed/train.parquet,Passed
+Size data/processed/train.parquet,Passed
+Checksum data/processed/train.parquet,Passed
+Private file exists data/processed/validation.parquet,Passed
+Private file ignored data/processed/validation.parquet,Passed
+Private file not tracked data/processed/validation.parquet,Passed
+Size data/processed/validation.parquet,Passed
+Checksum data/processed/validation.parquet,Passed
+Private file exists data/processed/test.parquet,Passed
+Private file ignored data/processed/test.parquet,Passed
+Private file not tracked data/processed/test.parquet,Passed
+Private file exists data/processed/split_manifest.parquet,Passed
+Private file ignored data/processed/split_manifest.parquet,Passed
+Private file not tracked data/processed/split_manifest.parquet,Passed
+Private file exists data/interim/cleaning_audit.parquet,Passed
+Private file ignored data/interim/cleaning_audit.parquet,Passed
+Private file not tracked data/interim/cleaning_audit.parquet,Passed
+Day 3 training checksum,Passed
+train columns,Passed
+train shape,Passed
+train frozen row count,Passed
+train partition membership,Passed
+train unique source IDs,Passed
+train source ID range,Passed
+train integral source IDs,Passed
+train unique serving vectors,Passed
+train no missing cells,Passed
+train finite values,Passed
+train nonnegative amount,Passed
+train both classes,Passed
+train exact chronological scope,Passed
+train dtype source_row_id,Passed
+train dtype Time,Passed
+train dtype V1,Passed
+train dtype V2,Passed
+train dtype V3,Passed
+train dtype V4,Passed
+train dtype V5,Passed
+train dtype V6,Passed
+train dtype V7,Passed
+train dtype V8,Passed
+train dtype V9,Passed
+train dtype V10,Passed
+train dtype V11,Passed
+train dtype V12,Passed
+train dtype V13,Passed
+train dtype V14,Passed
+train dtype V15,Passed
+train dtype V16,Passed
+train dtype V17,Passed
+train dtype V18,Passed
+train dtype V19,Passed
+train dtype V20,Passed
+train dtype V21,Passed
+train dtype V22,Passed
+train dtype V23,Passed
+train dtype V24,Passed
+train dtype V25,Passed
+train dtype V26,Passed
+train dtype V27,Passed
+train dtype V28,Passed
+train dtype Amount,Passed
+train dtype Class,Passed
+train dtype partition,Passed
+validation columns,Passed
+validation shape,Passed
+validation frozen row count,Passed
+validation partition membership,Passed
+validation unique source IDs,Passed
+validation source ID range,Passed
+validation integral source IDs,Passed
+validation unique serving vectors,Passed
+validation no missing cells,Passed
+validation finite values,Passed
+validation nonnegative amount,Passed
+validation both classes,Passed
+validation exact chronological scope,Passed
+validation dtype source_row_id,Passed
+validation dtype Time,Passed
+validation dtype V1,Passed
+validation dtype V2,Passed
+validation dtype V3,Passed
+validation dtype V4,Passed
+validation dtype V5,Passed
+validation dtype V6,Passed
+validation dtype V7,Passed
+validation dtype V8,Passed
+validation dtype V9,Passed
+validation dtype V10,Passed
+validation dtype V11,Passed
+validation dtype V12,Passed
+validation dtype V13,Passed
+validation dtype V14,Passed
+validation dtype V15,Passed
+validation dtype V16,Passed
+validation dtype V17,Passed
+validation dtype V18,Passed
+validation dtype V19,Passed
+validation dtype V20,Passed
+validation dtype V21,Passed
+validation dtype V22,Passed
+validation dtype V23,Passed
+validation dtype V24,Passed
+validation dtype V25,Passed
+validation dtype V26,Passed
+validation dtype V27,Passed
+validation dtype V28,Passed
+validation dtype Amount,Passed
+validation dtype Class,Passed
+validation dtype partition,Passed
+Disjoint IDs,Passed
+Disjoint time periods,Passed
+No exact serving-vector overlap,Passed
+Training class count matches Day 3,Passed
+train predictor order and exclusion,Passed
+validation predictor order and exclusion,Passed
+Three fixed baseline pipelines,Passed
+All predictors locked,Passed
+dummy_prior fit converged,Passed
+dummy_prior classifier class order,Passed
+dummy_prior fitted feature count,Passed
+dummy_prior fitted feature order,Passed
+logistic_raw_amount fit converged,Passed
+logistic_raw_amount classifier class order,Passed
+logistic_raw_amount fitted feature count,Passed
+logistic_raw_amount fitted feature order,Passed
+logistic_log_amount fit converged,Passed
+logistic_log_amount classifier class order,Passed
+logistic_log_amount fitted feature count,Passed
+logistic_log_amount fitted feature order,Passed
+logistic_raw_amount pca train-only sample count,Passed
+logistic_raw_amount pca train-only mean,Passed
+logistic_raw_amount pca train-only variance,Passed
+logistic_raw_amount amount train-only sample count,Passed
+logistic_raw_amount amount train-only mean,Passed
+logistic_raw_amount amount train-only variance,Passed
+logistic_raw_amount transformed feature order,Passed
+logistic_raw_amount train transform shape,Passed
+logistic_raw_amount train all finite,Passed
+logistic_raw_amount train transformed mean ~0,Passed
+logistic_raw_amount train transformed std 1 or constant,Passed
+logistic_raw_amount validation transform shape,Passed
+logistic_raw_amount validation all finite,Passed
+logistic_log_amount pca train-only sample count,Passed
+logistic_log_amount pca train-only mean,Passed
+logistic_log_amount pca train-only variance,Passed
+logistic_log_amount amount train-only sample count,Passed
+logistic_log_amount amount train-only mean,Passed
+logistic_log_amount amount train-only variance,Passed
+logistic_log_amount transformed feature order,Passed
+logistic_log_amount train transform shape,Passed
+logistic_log_amount train all finite,Passed
+logistic_log_amount train transformed mean ~0,Passed
+logistic_log_amount train transformed std 1 or constant,Passed
+logistic_log_amount validation transform shape,Passed
+logistic_log_amount validation all finite,Passed
+dummy_prior train probability shape,Passed
+dummy_prior train probabilities bounded,Passed
+dummy_prior train confusion totals,Passed
+dummy_prior train bounded average_precision,Passed
+dummy_prior train bounded roc_auc,Passed
+dummy_prior train bounded accuracy,Passed
+dummy_prior train bounded balanced_accuracy,Passed
+dummy_prior train bounded precision,Passed
+dummy_prior train bounded recall,Passed
+dummy_prior train bounded f1,Passed
+dummy_prior train bounded specificity,Passed
+dummy_prior train bounded brier_score,Passed
+dummy_prior validation probability shape,Passed
+dummy_prior validation probabilities bounded,Passed
+dummy_prior validation confusion totals,Passed
+dummy_prior validation bounded average_precision,Passed
+dummy_prior validation bounded roc_auc,Passed
+dummy_prior validation bounded accuracy,Passed
+dummy_prior validation bounded balanced_accuracy,Passed
+dummy_prior validation bounded precision,Passed
+dummy_prior validation bounded recall,Passed
+dummy_prior validation bounded f1,Passed
+dummy_prior validation bounded specificity,Passed
+dummy_prior validation bounded brier_score,Passed
+logistic_raw_amount train probability shape,Passed
+logistic_raw_amount train probabilities bounded,Passed
+logistic_raw_amount train confusion totals,Passed
+logistic_raw_amount train bounded average_precision,Passed
+logistic_raw_amount train bounded roc_auc,Passed
+logistic_raw_amount train bounded accuracy,Passed
+logistic_raw_amount train bounded balanced_accuracy,Passed
+logistic_raw_amount train bounded precision,Passed
+logistic_raw_amount train bounded recall,Passed
+logistic_raw_amount train bounded f1,Passed
+logistic_raw_amount train bounded specificity,Passed
+logistic_raw_amount train bounded brier_score,Passed
+logistic_raw_amount validation probability shape,Passed
+logistic_raw_amount validation probabilities bounded,Passed
+logistic_raw_amount validation confusion totals,Passed
+logistic_raw_amount validation bounded average_precision,Passed
+logistic_raw_amount validation bounded roc_auc,Passed
+logistic_raw_amount validation bounded accuracy,Passed
+logistic_raw_amount validation bounded balanced_accuracy,Passed
+logistic_raw_amount validation bounded precision,Passed
+logistic_raw_amount validation bounded recall,Passed
+logistic_raw_amount validation bounded f1,Passed
+logistic_raw_amount validation bounded specificity,Passed
+logistic_raw_amount validation bounded brier_score,Passed
+logistic_log_amount train probability shape,Passed
+logistic_log_amount train probabilities bounded,Passed
+logistic_log_amount train confusion totals,Passed
+logistic_log_amount train bounded average_precision,Passed
+logistic_log_amount train bounded roc_auc,Passed
+logistic_log_amount train bounded accuracy,Passed
+logistic_log_amount train bounded balanced_accuracy,Passed
+logistic_log_amount train bounded precision,Passed
+logistic_log_amount train bounded recall,Passed
+logistic_log_amount train bounded f1,Passed
+logistic_log_amount train bounded specificity,Passed
+logistic_log_amount train bounded brier_score,Passed
+logistic_log_amount validation probability shape,Passed
+logistic_log_amount validation probabilities bounded,Passed
+logistic_log_amount validation confusion totals,Passed
+logistic_log_amount validation bounded average_precision,Passed
+logistic_log_amount validation bounded roc_auc,Passed
+logistic_log_amount validation bounded accuracy,Passed
+logistic_log_amount validation bounded balanced_accuracy,Passed
+logistic_log_amount validation bounded precision,Passed
+logistic_log_amount validation bounded recall,Passed
+logistic_log_amount validation bounded f1,Passed
+logistic_log_amount validation bounded specificity,Passed
+logistic_log_amount validation bounded brier_score,Passed
+train dummy AP equals prevalence,Passed
+train dummy ROC-AUC equals 0.5,Passed
+train dummy probabilities use training prevalence,Passed
+validation dummy AP equals prevalence,Passed
+validation dummy ROC-AUC equals 0.5,Passed
+validation dummy probabilities use training prevalence,Passed
+Model ignored dummy_prior,Passed
+Model untracked dummy_prior,Passed
+Model saved dummy_prior,Passed
+Reload class order dummy_prior,Passed
+Reload predictor order dummy_prior,Passed
+Reload validation score parity dummy_prior,Passed
+Model ignored logistic_raw_amount,Passed
+Model untracked logistic_raw_amount,Passed
+Model saved logistic_raw_amount,Passed
+Reload class order logistic_raw_amount,Passed
+Reload predictor order logistic_raw_amount,Passed
+Reload validation score parity logistic_raw_amount,Passed
+Model ignored logistic_log_amount,Passed
+Model untracked logistic_log_amount,Passed
+Model saved logistic_log_amount,Passed
+Reload class order logistic_log_amount,Passed
+Reload predictor order logistic_log_amount,Passed
+Reload validation score parity logistic_log_amount,Passed
+Only train and validation loaded,Passed
+Train bytes unchanged,Passed
+Validation bytes unchanged,Passed
+Frozen plan unchanged,Passed
+Day 3 summary unchanged,Passed
+All baseline result rows,Passed
+All three private pipelines saved,Passed
+22 analytic reports,Passed
+10 charts,Passed
+Report number coverage,Passed
+Chart number coverage,Passed
+Nonempty reports/59_day4_input_inventory.csv,Passed
+Not ignored reports/59_day4_input_inventory.csv,Passed
+Nonempty reports/60_day4_partition_overview.csv,Passed
+Not ignored reports/60_day4_partition_overview.csv,Passed
+Nonempty reports/61_day4_schema_validation.csv,Passed
+Not ignored reports/61_day4_schema_validation.csv,Passed
+Nonempty reports/62_day4_class_distribution.csv,Passed
+Not ignored reports/62_day4_class_distribution.csv,Passed
+Nonempty reports/63_day4_feature_contract.csv,Passed
+Not ignored reports/63_day4_feature_contract.csv,Passed
+Nonempty reports/64_day4_baseline_specifications.csv,Passed
+Not ignored reports/64_day4_baseline_specifications.csv,Passed
+Nonempty reports/65_day4_preprocessing_fit_audit.csv,Passed
+Not ignored reports/65_day4_preprocessing_fit_audit.csv,Passed
+Nonempty reports/66_day4_training_transform_audit.csv,Passed
+Not ignored reports/66_day4_training_transform_audit.csv,Passed
+Nonempty reports/67_day4_validation_transform_audit.csv,Passed
+Not ignored reports/67_day4_validation_transform_audit.csv,Passed
+Nonempty reports/68_day4_model_fit_audit.csv,Passed
+Not ignored reports/68_day4_model_fit_audit.csv,Passed
+Nonempty reports/69_day4_training_metrics.csv,Passed
+Not ignored reports/69_day4_training_metrics.csv,Passed
+Nonempty reports/70_day4_validation_metrics.csv,Passed
+Not ignored reports/70_day4_validation_metrics.csv,Passed
+Nonempty reports/71_day4_confusion_counts.csv,Passed
+Not ignored reports/71_day4_confusion_counts.csv,Passed
+Nonempty reports/72_day4_per_class_metrics.csv,Passed
+Not ignored reports/72_day4_per_class_metrics.csv,Passed
+Nonempty reports/73_day4_validation_error_rates.csv,Passed
+Not ignored reports/73_day4_validation_error_rates.csv,Passed
+Nonempty reports/74_day4_train_validation_comparison.csv,Passed
+Not ignored reports/74_day4_train_validation_comparison.csv,Passed
+Nonempty reports/75_day4_validation_ranking.csv,Passed
+Not ignored reports/75_day4_validation_ranking.csv,Passed
+Nonempty reports/76_day4_model_artifact_inventory.csv,Passed
+Not ignored reports/76_day4_model_artifact_inventory.csv,Passed
+Nonempty reports/77_day4_baseline_findings.csv,Passed
+Not ignored reports/77_day4_baseline_findings.csv,Passed
+Nonempty reports/78_day4_quality_audit.csv,Passed
+Not ignored reports/78_day4_quality_audit.csv,Passed
+Nonempty reports/79_day5_experiment_plan.csv,Passed
+Not ignored reports/79_day5_experiment_plan.csv,Passed
+Nonempty reports/80_day5_handoff.csv,Passed
+Not ignored reports/80_day5_handoff.csv,Passed
+Nonempty images/24_validation_class_distribution.png,Passed
+Not ignored images/24_validation_class_distribution.png,Passed
+Nonempty images/25_training_amount_preprocessing.png,Passed
+Not ignored images/25_training_amount_preprocessing.png,Passed
+Nonempty images/26_validation_precision_recall_curve.png,Passed
+Not ignored images/26_validation_precision_recall_curve.png,Passed
+Nonempty images/27_validation_roc_curve.png,Passed
+Not ignored images/27_validation_roc_curve.png,Passed
+Nonempty images/28_validation_average_precision.png,Passed
+Not ignored images/28_validation_average_precision.png,Passed
+Nonempty images/29_validation_roc_auc.png,Passed
+Not ignored images/29_validation_roc_auc.png,Passed
+Nonempty images/30_validation_confusion_matrices.png,Passed
+Not ignored images/30_validation_confusion_matrices.png,Passed
+Nonempty images/31_validation_threshold_metrics.png,Passed
+Not ignored images/31_validation_threshold_metrics.png,Passed
+Nonempty images/32_validation_error_counts.png,Passed
+Not ignored images/32_validation_error_counts.png,Passed
+Nonempty images/33_baseline_train_validation_ap.png,Passed
+Not ignored images/33_baseline_train_validation_ap.png,Passed
+Nonempty docs/day4_baseline_modeling.md,Passed
+Not ignored docs/day4_baseline_modeling.md,Passed
+Nonempty README.md,Passed
+Not ignored README.md,Passed
+Nonempty CHANGELOG.md,Passed
+Not ignored CHANGELOG.md,Passed
+Not ignored reports/81_day4_validation_report.csv,Passed
+Not ignored reports/82_day4_summary.json,Passed
+Test remains ignored and untracked,Passed
+All checks passed,Passed

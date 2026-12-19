@@ -1,0 +1,4 @@
+experiment,task,fit_scope,validation_usage,test_usage
+unweighted_logistic_reference,Reuse Day 4 fixed baselines,train_only,development evaluation,none
+class_weighted_logistic,Class weights computed from training only,train_only,development evaluation,none
+training_only_resampling,Compare approved training-fold-only sampling; keep validation natural,train_only,development evaluation,none

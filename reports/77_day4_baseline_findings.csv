@@ -1,0 +1,7 @@
+finding,value,interpretation
+Validation prevalence (constant-score AP reference),0.001025493406257309,"Use as baseline, not performance target"
+Highest validation AP among fixed baselines,logistic_raw_amount,Provisional development reference only
+Leading validation AP,0.6441255986219703,Not independent holdout performance
+Default threshold,0.5,Illustrative; not optimized or authorized for payment decisions
+Test records opened,False,Reserved for Day 8
+Resampling or weighting,None,Day 5 compares imbalance-handling strategies

@@ -22,3 +22,10 @@
 - Added 24 reports and 12 figures, documented findings and Day 4 feature handoff.
 - No feature removal, resampling, fitting or test evaluation.
 <!-- /project7-day3 -->
+
+<!-- project7-day4 -->
+## Day 4 — v0.4.0
+- Verified the immutable training and validation partitions and frozen feature contract.
+- Implemented three fixed baseline pipelines and train-only preprocessing audits; evaluated development validation AP and fixed-threshold metrics.
+- Added 24 reports, ten charts, three private pipelines and Day 5 handoff. Test unopened; no balancing, tuning or threshold selection.
+<!-- /project7-day4 -->

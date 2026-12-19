@@ -1,0 +1,8 @@
+check,expected,observed,status
+Data paths read,train and validation only,"data/processed/train.parquet, data/processed/validation.parquet",Passed
+Feature count,29,29,Passed
+Fitted baseline pipelines,3,3,Passed
+Private models saved,3,3,Passed
+All class metrics in range,true,true,Passed
+Fitted preprocessing using validation,false,false,Passed
+Test access,false,false,Passed
