@@ -1,0 +1,7 @@
+setting,value
+server.address,127.0.0.1
+server.port,8501
+gatherUsageStats,False
+maximum_csv_bytes,262144
+maximum_csv_rows,1000
+release_route,local

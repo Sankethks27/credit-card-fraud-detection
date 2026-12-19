@@ -57,3 +57,10 @@
 - Completed one independent test score pass; published aggregate metrics, diagnostics, model card and Day 9 local-demo handoff.
 - Added 24 reports and ten figures, with no model fitting, retuning, threshold adjustment, post-test refit, learned-artifact distribution or external deployment.
 <!-- /project7-day8 -->
+
+<!-- DAY9:START -->
+## [0.9.0] — Day 9
+- Built a five-page Streamlit demo with strict single and batch input validation.
+- Added automated UI smoke tests, pinned application dependencies, and manual local verification workflow.
+- Preserved frozen model, threshold, source, and historical evaluation; no cloud deployment.
+<!-- DAY9:END -->

@@ -1,0 +1,6 @@
+step,action
+1,Activate project .venv
+2,python -m pip install -c requirements.txt streamlit
+3,python -m streamlit run app/app.py --server.address 127.0.0.1 --server.port 8501
+4,Open http://127.0.0.1:8501/ and test five pages and synthetic predictions
+5,Stop server with Ctrl+C; python scripts/record_local_verification.py

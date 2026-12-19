@@ -1,0 +1,11 @@
+case,status,expected
+empty frame,Passed,rejected
+reordered frame,Passed,rejected
+boolean feature,Passed,rejected
+complex feature,Passed,rejected
+null feature,Passed,rejected
+infinite feature,Passed,rejected
+negative amount frame,Passed,rejected
+str feature,Passed,rejected
+target feature,Passed,rejected
+too many rows,Passed,rejected

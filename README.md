@@ -156,3 +156,16 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Independent test precision recall](images/66_day8_test_precision_recall.png)
 <!-- /project7-day8 -->
+
+<!-- DAY9:START -->
+## Day 9 — Local Streamlit application
+
+Five-page educational demo: Overview, Single Prediction, Batch Prediction, Model Performance and Model Card.
+
+- Model: hist_leaves_15 (sigmoid_logit), locked threshold 0.169576756.
+- Independent test AP: 0.725848; recall: 75.68%; precision: 49.56%.
+- No post-test training, threshold changes or re-evaluation.
+- Run locally: python -m streamlit run app/app.py --server.address 127.0.0.1 --server.port 8501
+- Local model is intentionally ignored by Git. Cloud deployment and redistribution are not authorized.
+- See [Day 9 application guide](docs/day9_application_guide.md), [model card](docs/model_card.md) and [deployment status](reports/200_day9_deployment_status.json).
+<!-- DAY9:END -->

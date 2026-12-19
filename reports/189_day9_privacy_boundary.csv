@@ -1,0 +1,8 @@
+boundary,status,evidence
+Model artifact,Private local,models/final/day7_locked_fraud_model.joblib
+Dataset and split files,Private local,data/ ignored
+CSV input,Memory only,"UTF-8 numeric schema, size and row limits"
+Model outputs,User-triggered download only,No original feature columns
+Listening address,Local only,127.0.0.1
+Cloud authorization,Not authorized,Day 8 readiness
+Model redistribution,Not authorized,Day 8 readiness

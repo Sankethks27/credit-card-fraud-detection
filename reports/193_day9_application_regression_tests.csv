@@ -1,0 +1,8 @@
+test,status
+Locked model checksum,Passed
+Inference source checksum,Passed
+Historical metrics unchanged,Passed
+Direct score parity,Passed
+Synthetic single/batch parity,Passed
+Strict malformed-input rejection,Passed
+Five-page render and two scoring flows,Passed

@@ -1,0 +1,21 @@
+case,status,expected
+valid fabricated CSV,Passed,
+CSV scoring parity,Passed,
+output schema,Passed,
+missing column,Passed,rejected
+extra identifier,Passed,rejected
+target column,Passed,rejected
+wrong order,Passed,rejected
+duplicate column,Passed,rejected
+empty,Passed,rejected
+header only,Passed,rejected
+oversize,Passed,rejected
+malformed encoding,Passed,rejected
+short row,Passed,rejected
+extra cell,Passed,rejected
+invalid quote,Passed,rejected
+more than 1000 rows,Passed,rejected
+nonnumeric,Passed,rejected
+NaN,Passed,rejected
+infinity,Passed,rejected
+negative amount,Passed,rejected

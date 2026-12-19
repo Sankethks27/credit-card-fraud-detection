@@ -1,0 +1,8 @@
+scenario,status,page,expected_metric
+Render Overview,Passed,Overview,
+Render Single Prediction,Passed,Single Prediction,
+Render Batch Prediction,Passed,Batch Prediction,
+Render Model Performance,Passed,Model Performance,
+Render Model Card,Passed,Model Card,
+Synthetic single prediction,Passed,Single Prediction,Model score
+Synthetic batch prediction,Passed,Batch Prediction,Rows scored

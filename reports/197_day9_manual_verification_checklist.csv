@@ -1,0 +1,9 @@
+item,status
+Open Overview,Manually verified (user attestation)
+Open Single Prediction,Manually verified (user attestation)
+Open Batch Prediction,Manually verified (user attestation)
+Open Model Performance,Manually verified (user attestation)
+Open Model Card,Manually verified (user attestation)
+Score fabricated single example,Manually verified (user attestation)
+Score fabricated batch and download outputs,Manually verified (user attestation)
+Run manual verification script,Manually verified (user attestation)

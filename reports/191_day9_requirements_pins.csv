@@ -1,0 +1,8 @@
+package,version,file
+numpy,2.5.5,app/requirements.txt
+pandas,3.1.2,app/requirements.txt
+scipy,1.18.1,app/requirements.txt
+scikit-learn,1.10.0,app/requirements.txt
+joblib,1.6.0,app/requirements.txt
+threadpoolctl,3.8.0,app/requirements.txt
+streamlit,1.68.0,app/requirements.txt

@@ -1,0 +1,6 @@
+activity,count,scope
+test row reads on Day 9,0,Source review: only historical aggregate metrics loaded
+model fitting,0,Only original inference functions called
+new test scoring,0,Only fabricated inference examples
+threshold modifications,0,Digest and contract verified
+new model artifacts,0,Original private model reused

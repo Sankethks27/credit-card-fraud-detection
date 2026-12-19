@@ -1,0 +1,7 @@
+task,input
+Confirm manual local verification,reports/200_day9_deployment_status.json
+Finalize executive summary,reports/178_day8_summary.json
+Preserve model card and limitations,docs/model_card.md
+Audit all reports and artifacts,reports/202_day9_summary.json
+Finalize GitHub portfolio documentation,README.md
+Maintain local-only release decision unless authorization changes,reports/176_day8_deployment_readiness.json

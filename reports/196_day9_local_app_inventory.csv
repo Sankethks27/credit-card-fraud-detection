@@ -1,0 +1,11 @@
+file,scope
+app/app.py,"source, aggregate metadata or documentation"
+app/app_logic.py,"source, aggregate metadata or documentation"
+app/assets/dashboard.json,"source, aggregate metadata or documentation"
+app/requirements.txt,"source, aggregate metadata or documentation"
+.streamlit/config.toml,"source, aggregate metadata or documentation"
+scripts/record_local_verification.py,"source, aggregate metadata or documentation"
+docs/day9_application_guide.md,"source, aggregate metadata or documentation"
+README.md,"source, aggregate metadata or documentation"
+CHANGELOG.md,"source, aggregate metadata or documentation"
+models/final/day7_locked_fraud_model.joblib,ignored and local only

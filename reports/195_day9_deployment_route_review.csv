@@ -1,0 +1,4 @@
+route,allowed,reason
+local,True,Day 8 permits local educational demo
+public,False,Public redistribution not authorized
+restricted,False,External hosting not authorized

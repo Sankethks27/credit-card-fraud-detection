@@ -1,0 +1,6 @@
+page,purpose
+Overview,Historical aggregate metrics and confusion counts
+Single Prediction,One fabricated 29-feature vector
+Batch Prediction,Strict CSV parsing and output-only download
+Model Performance,Frozen validation and independent test metrics
+Model Card,"Intended use, limitations, attribution and model card"

@@ -1,0 +1,6 @@
+finding,result
+Application,Five local pages generated and tested
+Independent test AP,0.7258476156989693
+Independent test recall,0.7567567567567568
+Illustrative target met on test,False
+Deployment,Local only; external review pending
