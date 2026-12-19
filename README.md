@@ -69,3 +69,25 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Validation average precision](images/28_validation_average_precision.png)
 <!-- /project7-day4 -->
+
+<!-- project7-day5 -->
+## Day 5 — Imbalanced Learning and Training-only Resampling
+- Reproduced three Day 4 baselines; fitted three logistic candidates with balanced class weights, random minority oversampling or random majority undersampling.
+- All learned preprocessing on original train; sampling restricted to training only. Fixed ratio 1:10; validation natural and test unopened.
+- Best all-candidate validation AP: 0.773218 (logistic_balanced_weight); best new validation AP: 0.773218 (logistic_balanced_weight). Development results only.
+
+| Model | AP | ROC-AUC | Precision | Recall | F1 | FP | FN |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| logistic_balanced_weight | 0.773218 | 0.970619 | 0.026221 | 0.894737 | 0.050949 | 1894 | 6 |
+| logistic_random_oversampling | 0.725011 | 0.970174 | 0.237113 | 0.807018 | 0.366534 | 148 | 11 |
+| logistic_raw_amount | 0.644126 | 0.967975 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| logistic_log_amount | 0.621655 | 0.967625 | 0.642857 | 0.473684 | 0.545455 | 15 | 30 |
+| logistic_random_undersampling | 0.257178 | 0.977711 | 0.134454 | 0.842105 | 0.231884 | 309 | 9 |
+| dummy_prior | 0.001025 | 0.500000 | 0.000000 | 0.000000 | 0.000000 | 0 | 57 |
+
+[Day 5 notebook](notebooks/05_imbalanced_learning_resampling.ipynb) · [Imbalance findings](docs/day5_imbalanced_learning.md).
+
+![Training sampling prevalence](images/35_day5_sampling_prevalence.png)
+
+![Validation average precision](images/39_day5_validation_average_precision.png)
+<!-- /project7-day5 -->

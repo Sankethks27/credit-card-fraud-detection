@@ -1,0 +1,10 @@
+item,value,instruction
+train,data/processed/train.parquet,Fit only on original train; any sampling confined to train folds
+validation,data/processed/validation.parquet,Natural prevalence; comparison only
+test,data/processed/test.parquet,Do not open until Day 8
+previous_baselines,reports/76_day4_model_artifact_inventory.csv,Load only verified local artifacts
+new_models,reports/101_day5_model_artifact_inventory.csv,Load only verified local artifacts
+performance,reports/94_day5_validation_metrics.csv,Compare AP primary; threshold 0.50 for illustrative development results
+ranking,reports/99_day5_validation_ranking.csv,Provisional only; retain candidates
+sampling_plan,reports/87_day5_sampling_specifications.csv,Recreate sampling only within future train folds
+day6_plan,reports/103_day6_experiment_plan.csv,Fixed tree ensembles; no independent test access

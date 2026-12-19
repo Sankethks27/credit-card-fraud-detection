@@ -1,0 +1,4 @@
+model,source,index_range_valid,deterministic_seed,sampling_reproducible,validation_rows_sampled,test_rows_sampled,synthetic_rows,saved_row_indices
+logistic_balanced_weight,training_positions_only,True,42,True,0,0,0,False
+logistic_random_oversampling,training_positions_only,True,42,True,0,0,0,False
+logistic_random_undersampling,training_positions_only,True,42,True,0,0,0,False

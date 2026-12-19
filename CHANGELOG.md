@@ -29,3 +29,10 @@
 - Implemented three fixed baseline pipelines and train-only preprocessing audits; evaluated development validation AP and fixed-threshold metrics.
 - Added 24 reports, ten charts, three private pipelines and Day 5 handoff. Test unopened; no balancing, tuning or threshold selection.
 <!-- /project7-day4 -->
+
+<!-- project7-day5 -->
+## Day 5 — v0.5.0
+- Reproduced verified Day 4 baselines and compared balanced loss weighting, random oversampling and random undersampling confined to training.
+- Added 24 reports, ten charts, three private fitted pipelines and Day 6 handoff.
+- Kept validation natural, test unopened, and threshold fixed; no calibration or hyperparameter optimization.
+<!-- /project7-day5 -->

@@ -1,0 +1,9 @@
+finding,value,interpretation
+Day 4 reference,logistic_raw_amount,Previously leading fixed baseline by validation AP
+Day 4 reference validation AP,0.6441255986219703,Reproduced today
+Highest validation AP among all six candidates,logistic_balanced_weight,Provisional development reference only
+Highest validation AP,0.7732179639952345,Not independent test performance
+Highest validation AP among new models,logistic_balanced_weight,Imbalance strategy comparison
+Highest new validation AP,0.7732179639952345,Compare with original unweighted reference
+Validation distribution,"natural, unchanged",No validation or test resampling
+Threshold,0.5,Illustrative; not optimized; scores not calibrated

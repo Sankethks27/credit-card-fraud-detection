@@ -1,0 +1,4 @@
+experiment,task,fit_scope,test_usage
+previous_baselines_and_imbalance_strategies,Compare verified Day 4 and Day 5 results,train_only,none
+random_forest,Fixed class-aware random forest candidate; preserve feature contract,train_only,none
+gradient_boosting,Fixed tree boosting candidate with supported installed libraries; no tuning yet,train_only,none

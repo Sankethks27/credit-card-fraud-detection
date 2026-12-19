@@ -1,0 +1,4 @@
+model,fit_scope,original_preprocessor_rows,classifier_fit_rows,iterations,fit_seconds,convergence_warning,class_weight,sampling_strategy
+logistic_balanced_weight,train_only,165619,165619,38,0.8341386000392959,False,balanced,balanced class weights
+logistic_random_oversampling,train_only,165619,181805,30,0.6455789000028744,False,none,random minority sampling with replacement
+logistic_random_undersampling,train_only,165619,3762,26,0.1458292999304831,False,none,random majority sampling without replacement

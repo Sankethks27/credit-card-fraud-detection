@@ -1,0 +1,7 @@
+model,transformer,fit_partition,rows_fit,sample_count_matches,mean_matches_original_train,variance_matches_original_train
+logistic_balanced_weight,pca,original_train,165619,True,True,True
+logistic_balanced_weight,amount,original_train,165619,True,True,True
+logistic_random_oversampling,pca,original_train,165619,True,True,True
+logistic_random_oversampling,amount,original_train,165619,True,True,True
+logistic_random_undersampling,pca,original_train,165619,True,True,True
+logistic_random_undersampling,amount,original_train,165619,True,True,True

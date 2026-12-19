@@ -1,0 +1,4 @@
+model,strategy,class_weight,target_minority_majority_ratio,random_state,C,solver,max_iter,threshold,fit_scope
+logistic_balanced_weight,balanced class weights,balanced,,42,1.0,lbfgs,1000,0.5,train_only
+logistic_random_oversampling,random minority sampling with replacement,none,0.1,42,1.0,lbfgs,1000,0.5,train_only
+logistic_random_undersampling,random majority sampling without replacement,none,0.1,42,1.0,lbfgs,1000,0.5,train_only

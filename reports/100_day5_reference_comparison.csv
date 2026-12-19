@@ -1,0 +1,4 @@
+model,day4_reference,ap_delta,recall_delta_at_050,precision_delta_at_050,f1_delta_at_050,false_positive_delta,false_negative_delta
+logistic_balanced_weight,logistic_raw_amount,0.12909236537326418,0.4210526315789474,-0.6166360631656262,-0.49450549450549447,1879,-24
+logistic_random_oversampling,logistic_raw_amount,0.08088502880057802,0.3333333333333333,-0.40574374079528724,-0.17892068091271274,133,-19
+logistic_random_undersampling,logistic_raw_amount,-0.38694796819966726,0.3684210526315789,-0.5084033613445379,-0.3135704874835309,294,-21

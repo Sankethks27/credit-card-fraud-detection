@@ -1,0 +1,4 @@
+model,original_rows,fit_rows,fit_nonfraud,fit_fraud,fit_fraud_prevalence,fit_minority_majority_ratio,unique_training_positions,extra_duplicate_positions,dropped_training_positions,class_weight
+logistic_balanced_weight,165619,165619,165277,342,0.0020649804672169254,0.0020692534351422157,165619,0,0,balanced
+logistic_random_oversampling,165619,181805,165277,16528,0.09091059101784879,0.10000181513459223,165619,16186,0,none
+logistic_random_undersampling,165619,3762,3420,342,0.09090909090909091,0.1,3762,0,161857,none
