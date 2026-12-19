@@ -1,0 +1,21 @@
+method,bin_lower,bin_upper,count,mean_score,observed_fraud_fraction,status
+raw,0.0,0.1,47626,,,Suppressed (small class cell)
+raw,0.1,0.2,4410,,,Suppressed (small class cell)
+raw,0.2,0.3,1487,,,Suppressed (small class cell)
+raw,0.3,0.4,792,,,Suppressed (small class cell)
+raw,0.4,0.5,472,,,Suppressed (small class cell)
+raw,0.5,0.6,241,,,Suppressed (small class cell)
+raw,0.6,0.7,174,,,Suppressed (small class cell)
+raw,0.7,0.8,146,,,Suppressed (small class cell)
+raw,0.8,0.9,138,,,Suppressed (small class cell)
+raw,0.9,1.0,97,0.9510649563848049,0.4639175257731959,Published
+sigmoid_logit,0.0,0.1,55409,0.0006857318494676901,0.00019852370553520186,Published
+sigmoid_logit,0.1,0.2,80,,,Suppressed (small class cell)
+sigmoid_logit,0.2,0.3,23,,,Suppressed (small class cell)
+sigmoid_logit,0.3,0.4,19,,,Suppressed (small class cell)
+sigmoid_logit,0.4,0.5,5,,,Suppressed (small class cell)
+sigmoid_logit,0.5,0.6,5,,,Suppressed (small class cell)
+sigmoid_logit,0.6,0.7,5,,,Suppressed (small class cell)
+sigmoid_logit,0.7,0.8,37,,,Suppressed (small class cell)
+sigmoid_logit,0.8,0.9,0,,,Suppressed (small class cell)
+sigmoid_logit,0.9,1.0,0,,,Suppressed (small class cell)

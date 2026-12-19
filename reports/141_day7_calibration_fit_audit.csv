@@ -1,0 +1,2 @@
+base_fit_rows,calibrator_fit_rows,calibrator_fraud_rows,disjoint_training_segments,strictly_later_calibration,class_weight,base_family,base_fit_seconds,calibration_mapping,epsilon,monotone_increasing,external_validation_fit,test_fit
+132495,33124,84,True,True,none,hist_gradient_boosting,0.6990233999677002,sigmoid logistic on clipped logit base score,1e-06,True,False,False

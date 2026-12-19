@@ -1,0 +1,2 @@
+candidate,score_method,role,rows,threshold,average_precision,roc_auc,brier_score,accuracy,balanced_accuracy,precision,recall,f1,specificity,true_negative,false_positive,false_negative,true_positive
+hist_leaves_15,sigmoid_logit,development_validation_only,55583,0.1695767562513482,0.7486225017062949,0.9718491289997857,0.00046601068307997837,0.9987046399078855,0.9029594797063616,0.42990654205607476,0.8070175438596491,0.5609756097560976,0.9989014155530742,55465,61,11,46

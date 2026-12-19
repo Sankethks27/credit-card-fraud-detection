@@ -1,0 +1,147 @@
+{
+    "project": "Credit Card Fraud Detection",
+    "lock_version": "1.0.0",
+    "locked_at": "2026-12-19T07:18:57.750534+00:00",
+    "candidate": "hist_leaves_15",
+    "configuration": {
+        "family": "hist_gradient_boosting",
+        "params": {
+            "max_iter": 40,
+            "max_leaf_nodes": 15,
+            "min_samples_leaf": 30,
+            "learning_rate": 0.08,
+            "l2_regularization": 1.0,
+            "class_weight": "balanced",
+            "early_stopping": false,
+            "random_state": 42
+        }
+    },
+    "model_features": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "Amount"
+    ],
+    "metadata_columns": [
+        "source_row_id",
+        "Time",
+        "partition"
+    ],
+    "target": "Class",
+    "positive_class": 1,
+    "score_method": "sigmoid_logit",
+    "epsilon": 1e-06,
+    "decision_rule": "score >= threshold",
+    "threshold": 0.1695767562513482,
+    "threshold_selection": {
+        "dataset": "external_development_validation",
+        "recall_target": 0.8,
+        "rule": "max precision among recall >= target; ties higher recall then higher threshold"
+    },
+    "selection": {
+        "method": "three chronological folds within earlier development",
+        "mean_fold_ap": 0.7346022036799692,
+        "std_fold_ap": 0.05793001500627112,
+        "tie_break": "lower std AP, then candidate ID"
+    },
+    "base_fit": {
+        "partition": "earlier_training_development",
+        "rows": 132495,
+        "fraud_rows": 258,
+        "calibration_cutoff_exclusive": 81799.0
+    },
+    "calibration_fit": {
+        "partition": "later_training_holdback",
+        "rows": 33124,
+        "fraud_rows": 84,
+        "selected_method": "sigmoid_logit",
+        "selection_rule": "sigmoid only if monotone positive and external validation Brier improves by >1e-12; raw otherwise",
+        "raw_validation_brier": 0.014768063900037523,
+        "sigmoid_validation_brier": 0.00046601068307997837,
+        "calibrator_fit_on_validation": false
+    },
+    "validation_metrics": {
+        "rows": 55583,
+        "threshold": 0.1695767562513482,
+        "average_precision": 0.7486225017062949,
+        "roc_auc": 0.9718491289997857,
+        "brier_score": 0.00046601068307997837,
+        "accuracy": 0.9987046399078855,
+        "balanced_accuracy": 0.9029594797063616,
+        "precision": 0.42990654205607476,
+        "recall": 0.8070175438596491,
+        "f1": 0.5609756097560976,
+        "specificity": 0.9989014155530742,
+        "true_negative": 55465,
+        "false_positive": 61,
+        "false_negative": 11,
+        "true_positive": 46
+    },
+    "artifact": {
+        "model": "hist_leaves_15",
+        "file": "models/final/day7_locked_fraud_model.joblib",
+        "role": "private_locked_day7_model_bundle",
+        "size_bytes": 86262,
+        "sha256": "9276f9da35fe9ce81366897cec7d5c44e6d1af4c3493ff867305e08aaa6bd3a7",
+        "score_parity": true,
+        "classification_parity": true,
+        "fit_partition": "earlier_training_development",
+        "calibration_fit_partition": "later_training_holdback",
+        "scope": "local_only"
+    },
+    "inference_source": {
+        "file": "src/fraud_inference.py",
+        "sha256": "3db9b1bbe55591a6d30d02a1f954f7528fa1a8cd296dadb9e600f238f4d5fb20"
+    },
+    "inputs": {
+        "day6_summary_sha256": "41575c64f724e6c65e0774bb9b534d10cc7c1ceac4dfb99c0fc2367d8c6151f1",
+        "frozen_plan_sha256": "aa33494d8d12f62c1d4571f16fc0026a71276886f4a35b5217beb8073bfdbb94",
+        "train_sha256": "c06d35bee195f0518aa04925cdf6d48ca2a8b4fc4a1724f3c9a00906b222bc3f",
+        "validation_sha256": "8ae184798978a10feb5ddcf8065b37360375f0e87ba00f881fa5d69f3c320a80",
+        "test_file": "data/processed/test.parquet",
+        "test_sha256_from_day2_manifest_not_recomputed": "da835609b87e764345fd4e7d7d58b09553223e2035f05931a2a087446b958a0e"
+    },
+    "python_version": "3.14.3",
+    "package_versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "scikit-learn": "1.10.0",
+        "joblib": "1.6.0",
+        "pyarrow": "26.0.1",
+        "threadpoolctl": "3.8.0",
+        "ipython": "9.19.1",
+        "ipykernel": "7.4.0"
+    },
+    "test_loaded": false,
+    "test_evaluated": false,
+    "no_refit_after_lock": true,
+    "status": "Locked"
+}

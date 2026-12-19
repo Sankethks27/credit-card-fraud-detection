@@ -43,3 +43,10 @@
 - Added 24 reports, ten charts, three private tree ensemble pipelines and Day 7 handoff.
 - No manual resampling for new trees, tuning, calibration, threshold selection or independent test access.
 <!-- /project7-day6 -->
+
+<!-- project7-day7 -->
+## Day 7 — v0.7.0
+- Compared eight predeclared configurations on three expanding chronological training folds; held back a later training segment for sigmoid calibration fitting.
+- Assessed raw/sigmoid scoring on natural development validation, locked one exact threshold and portable private fitted bundle, added strict inference source.
+- Added 24 reports, ten charts and Day 8 handoff. Independent test unopened; no post-lock refitting.
+<!-- /project7-day7 -->

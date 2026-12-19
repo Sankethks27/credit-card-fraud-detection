@@ -1,0 +1,4 @@
+fold,fit_rows,fit_fraud_rows,evaluation_rows,evaluation_fraud_rows,fit_end_exclusive_seconds,evaluation_end_exclusive_seconds,calibration_loaded_for_fit,external_validation_used,test_used
+1,52998,155,26498,43,46320.0,58866.0,False,False,False
+2,79496,198,26500,36,58866.0,71102.0,False,False,False
+3,105996,234,26499,24,71102.0,81799.0,False,False,False

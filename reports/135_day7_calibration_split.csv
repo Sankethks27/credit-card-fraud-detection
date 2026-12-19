@@ -1,0 +1,3 @@
+segment,rows,fraud_rows,nonfraud_rows,minimum_elapsed_seconds,maximum_elapsed_seconds,role
+base_development,132495,258,132237,0.0,81797.0,calibrator fit only
+calibration_holdback,33124,84,33040,81799.0,120395.0,calibrator fit only

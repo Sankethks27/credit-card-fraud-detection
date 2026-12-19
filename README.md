@@ -116,3 +116,15 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Validation AP ranking](images/48_day6_validation_average_precision.png)
 <!-- /project7-day6 -->
+
+<!-- project7-day7 -->
+## Day 7 — Temporal Tuning, Calibration and Threshold Lock
+- Compared eight configurations over three expanding chronological folds; dedicated later train calibration holdback.
+- Locked **hist_leaves_15** (sigmoid_logit), mean temporal fold AP 0.734602, full precision threshold 0.1695767562513482.
+- Development validation AP 0.748623, precision 0.429907, recall 0.807018, F1 0.560976. Validation was used for score-method and threshold decisions; test is unopened.
+- [Day 7 notebook](notebooks/07_hyperparameter_tuning.ipynb) · [Tuning findings](docs/day7_hyperparameter_tuning.md) · [Locked configuration](reports/152_day7_locked_configuration.json).
+
+![Temporal grid AP](images/56_day7_tuning_mean_ap.png)
+
+![Locked development precision recall](images/60_day7_locked_precision_recall.png)
+<!-- /project7-day7 -->

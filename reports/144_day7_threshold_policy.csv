@@ -1,0 +1,2 @@
+score_method,decision_rule,recall_target,primary_rule,tie_break_1,tie_break_2,candidates_evaluated,eligible_candidates,locked_threshold,dataset,test_used
+sigmoid_logit,score >= threshold,0.8,maximum validation precision subject to recall >= target,higher recall,higher threshold,25377,25319,0.1695767562513482,external_development_validation,False

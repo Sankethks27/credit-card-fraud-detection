@@ -1,0 +1,8 @@
+item,value,instruction
+locked_configuration,reports/152_day7_locked_configuration.json,Use committed lock without alteration
+locked_bundle,models/final/day7_locked_fraud_model.joblib,Local only; verify committed SHA-256 before trusted load
+scoring_module,src/fraud_inference.py,Verify source SHA-256 then use predict_scores/predict_classes; no fit
+test,data/processed/test.parquet,"Open for independent evaluation only on Day 8, verify frozen hash first"
+prior_validation_results,reports/146_day7_locked_validation_metrics.csv,Development only; compare cautiously with independent results
+feature_contract,reports/149_day7_feature_contract.csv,Exact ordered 29 predictors; Class and metadata excluded
+test_policy,"evaluate once, no refit or threshold change",Record actual results even if worse than validation; no test-driven model changes
