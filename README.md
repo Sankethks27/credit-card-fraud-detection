@@ -128,3 +128,31 @@ Raw dataset and future learned model artifacts remain local pending review.
 
 ![Locked development precision recall](images/60_day7_locked_precision_recall.png)
 <!-- /project7-day7 -->
+
+<!-- project7-day8 -->
+## Day 8 — Independent Final Test Evaluation
+- Verified and evaluated the immutable Day 7 locked model **hist_leaves_15**, scoring method sigmoid_logit, threshold 0.1695767562513482; no refit or threshold change.
+- Chronological independent test: 54,461 retained transactions (74 fraud). AP 0.725848, ROC-AUC 0.978935, precision 0.495575, recall 0.756757, F1 0.598930.
+- Original model remains local. Historical educational benchmark only; no external deployment authorization or real-world payment decisions.
+
+| Metric | Development validation | Independent test |
+|---|---:|---:|
+| Average Precision | 0.748623 | 0.725848 |
+| Roc Auc | 0.971849 | 0.978935 |
+| Precision | 0.429907 | 0.495575 |
+| Recall | 0.807018 | 0.756757 |
+| F1 | 0.560976 | 0.598930 |
+| Accuracy | 0.998705 | 0.998623 |
+| Balanced Accuracy | 0.902959 | 0.877854 |
+| Brier Score | 0.000466 | 0.000614 |
+| False Positive | 61 | 57 |
+| False Negative | 11 | 18 |
+| True Positive | 46 | 56 |
+| True Negative | 55,465 | 54,330 |
+
+[Day 8 notebook](notebooks/08_final_model_evaluation.ipynb) · [Independent evaluation](docs/day8_final_evaluation.md) · [Model card](docs/model_card.md).
+
+![Independent test confusion matrix](images/65_day8_test_confusion_matrix.png)
+
+![Independent test precision recall](images/66_day8_test_precision_recall.png)
+<!-- /project7-day8 -->

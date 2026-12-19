@@ -1,0 +1,2 @@
+evaluated_at,test_file,verified_frozen_test_sha256,test_value_reads_total,test_score_calls_total,current_run_scored_test,model_fit_calls,threshold_changes,row_level_output_files,audit_receipt_scope,aggregate_packet_scope,status
+2026-12-19T07:33:35.421950+00:00,data/processed/test.parquet,da835609b87e764345fd4e7d7d58b09553223e2035f05931a2a087446b958a0e,1,1,True,0,0,0,local_only,local_only,Completed

@@ -1,0 +1,3 @@
+file,sha256,size_bytes,role,modified,fit_after_lock,scope
+models/final/day7_locked_fraud_model.joblib,9276f9da35fe9ce81366897cec7d5c44e6d1af4c3493ff867305e08aaa6bd3a7,86262,same_day7_locked_bundle,False,False,local_only
+src/fraud_inference.py,3db9b1bbe55591a6d30d02a1f954f7528fa1a8cd296dadb9e600f238f4d5fb20,2546,same_strict_inference_module,False,False,committed_source

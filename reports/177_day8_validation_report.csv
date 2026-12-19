@@ -1,0 +1,338 @@
+check,status
+Required reports/16_day1_summary.json,Passed
+Committed reports/16_day1_summary.json,Passed
+Unchanged from HEAD reports/16_day1_summary.json,Passed
+Required reports/34_day2_summary.json,Passed
+Committed reports/34_day2_summary.json,Passed
+Unchanged from HEAD reports/34_day2_summary.json,Passed
+Required reports/58_day3_summary.json,Passed
+Committed reports/58_day3_summary.json,Passed
+Unchanged from HEAD reports/58_day3_summary.json,Passed
+Required reports/82_day4_summary.json,Passed
+Committed reports/82_day4_summary.json,Passed
+Unchanged from HEAD reports/82_day4_summary.json,Passed
+Required reports/106_day5_summary.json,Passed
+Committed reports/106_day5_summary.json,Passed
+Unchanged from HEAD reports/106_day5_summary.json,Passed
+Required reports/130_day6_summary.json,Passed
+Committed reports/130_day6_summary.json,Passed
+Unchanged from HEAD reports/130_day6_summary.json,Passed
+Required reports/154_day7_summary.json,Passed
+Committed reports/154_day7_summary.json,Passed
+Unchanged from HEAD reports/154_day7_summary.json,Passed
+Required reports/152_day7_locked_configuration.json,Passed
+Committed reports/152_day7_locked_configuration.json,Passed
+Unchanged from HEAD reports/152_day7_locked_configuration.json,Passed
+Required reports/151_day8_handoff.csv,Passed
+Committed reports/151_day8_handoff.csv,Passed
+Unchanged from HEAD reports/151_day8_handoff.csv,Passed
+Required reports/146_day7_locked_validation_metrics.csv,Passed
+Committed reports/146_day7_locked_validation_metrics.csv,Passed
+Unchanged from HEAD reports/146_day7_locked_validation_metrics.csv,Passed
+Required reports/148_day7_model_artifact_inventory.csv,Passed
+Committed reports/148_day7_model_artifact_inventory.csv,Passed
+Unchanged from HEAD reports/148_day7_model_artifact_inventory.csv,Passed
+Required reports/149_day7_feature_contract.csv,Passed
+Committed reports/149_day7_feature_contract.csv,Passed
+Unchanged from HEAD reports/149_day7_feature_contract.csv,Passed
+Required docs/frozen_split_plan.json,Passed
+Committed docs/frozen_split_plan.json,Passed
+Unchanged from HEAD docs/frozen_split_plan.json,Passed
+Required docs/fraud_modeling_plan.json,Passed
+Committed docs/fraud_modeling_plan.json,Passed
+Unchanged from HEAD docs/fraud_modeling_plan.json,Passed
+Required docs/dataset_attribution.md,Passed
+Committed docs/dataset_attribution.md,Passed
+Unchanged from HEAD docs/dataset_attribution.md,Passed
+Required src/fraud_preprocessing.py,Passed
+Committed src/fraud_preprocessing.py,Passed
+Unchanged from HEAD src/fraud_preprocessing.py,Passed
+Required src/fraud_inference.py,Passed
+Committed src/fraud_inference.py,Passed
+Unchanged from HEAD src/fraud_inference.py,Passed
+Required notebooks/07_hyperparameter_tuning.ipynb,Passed
+Committed notebooks/07_hyperparameter_tuning.ipynb,Passed
+Unchanged from HEAD notebooks/07_hyperparameter_tuning.ipynb,Passed
+Required requirements.txt,Passed
+Committed requirements.txt,Passed
+Unchanged from HEAD requirements.txt,Passed
+Required .gitignore,Passed
+Committed .gitignore,Passed
+Unchanged from HEAD .gitignore,Passed
+Day 1 completed,Passed
+Day 1 checks passed,Passed
+Day 2 completed,Passed
+Day 2 checks passed,Passed
+Day 3 completed,Passed
+Day 3 checks passed,Passed
+Day 4 completed,Passed
+Day 4 checks passed,Passed
+Day 5 completed,Passed
+Day 5 checks passed,Passed
+Day 6 completed,Passed
+Day 6 checks passed,Passed
+Day 7 completed,Passed
+Day 7 checks passed,Passed
+Day 2 references Day 1,Passed
+Day 3 references Day 2,Passed
+Day 4 references Day 3,Passed
+Day 5 references Day 4,Passed
+Day 6 references Day 5,Passed
+Day 7 and lock reference Day 6,Passed
+Frozen plan unchanged,Passed
+Day 2 preprocessing source unchanged,Passed
+Frozen file inventory,Passed
+Frozen cutoffs,Passed
+Dataset source identity,Passed
+Frozen no-overlap audits,Passed
+Feature contract,Passed
+Metadata contract,Passed
+Target and positive class,Passed
+Lock status,Passed
+Locked config path,Passed
+Lock configuration checksum,Passed
+All prior stages preserved test reservation,Passed
+Day 7 untouched test and raw data,Passed
+Earlier test evaluation flags false,Passed
+Day 7 expected data usage,Passed
+Day 7 final model selected,Passed
+Scoring method matches,Passed
+Candidate/configuration matches,Passed
+Locked threshold exact match,Passed
+Lock decision rule,Passed
+Locked validation record exact match,Passed
+Runtime Python version,Passed
+Pinned package numpy,Passed
+Pinned package pandas,Passed
+Pinned package scipy,Passed
+Pinned package matplotlib,Passed
+Pinned package seaborn,Passed
+Pinned package scikit-learn,Passed
+Pinned package joblib,Passed
+Pinned package pyarrow,Passed
+Pinned package threadpoolctl,Passed
+Pinned package ipython,Passed
+Pinned package ipykernel,Passed
+Locked training fingerprint matches manifest,Passed
+Locked validation fingerprint matches manifest,Passed
+Expected test path,Passed
+Test fingerprint in frozen lock,Passed
+Private path exists data/processed/cleaned_transactions.parquet,Passed
+Private path size data/processed/cleaned_transactions.parquet,Passed
+Private path ignored data/processed/cleaned_transactions.parquet,Passed
+Private path untracked data/processed/cleaned_transactions.parquet,Passed
+Private path exists data/processed/train.parquet,Passed
+Private path size data/processed/train.parquet,Passed
+Private path ignored data/processed/train.parquet,Passed
+Private path untracked data/processed/train.parquet,Passed
+Private path exists data/processed/validation.parquet,Passed
+Private path size data/processed/validation.parquet,Passed
+Private path ignored data/processed/validation.parquet,Passed
+Private path untracked data/processed/validation.parquet,Passed
+Private path exists data/processed/test.parquet,Passed
+Private path size data/processed/test.parquet,Passed
+Private path ignored data/processed/test.parquet,Passed
+Private path untracked data/processed/test.parquet,Passed
+Private path exists data/processed/split_manifest.parquet,Passed
+Private path size data/processed/split_manifest.parquet,Passed
+Private path ignored data/processed/split_manifest.parquet,Passed
+Private path untracked data/processed/split_manifest.parquet,Passed
+Private path exists data/interim/cleaning_audit.parquet,Passed
+Private path size data/interim/cleaning_audit.parquet,Passed
+Private path ignored data/interim/cleaning_audit.parquet,Passed
+Private path untracked data/interim/cleaning_audit.parquet,Passed
+Raw excluded,Passed
+Locked artifact manifest matches Day 7,Passed
+Locked bundle path,Passed
+Locked artifact local scope,Passed
+Locked bundle exists,Passed
+Locked model size,Passed
+Locked model checksum,Passed
+Locked model ignored,Passed
+Locked model untracked,Passed
+Inference source manifest,Passed
+Inference source checksum,Passed
+Bundle version and class,Passed
+Bundle candidate and configuration,Passed
+Bundle feature metadata,Passed
+Bundle threshold EXACT,Passed
+Bundle calibration mapping,Passed
+Bundle decision rule,Passed
+Bundle training counts,Passed
+Base model feature and class order,Passed
+Calibrator matches lock,Passed
+Audit file ignored data/evaluation_audit/day8_test_access.json,Passed
+Audit file untracked data/evaluation_audit/day8_test_access.json,Passed
+Audit file ignored data/evaluation_audit/day8_aggregate_evaluation.json,Passed
+Audit file untracked data/evaluation_audit/day8_aggregate_evaluation.json,Passed
+No orphan evaluation packet,Passed
+Independent test fingerprint matches committed manifest,Passed
+Independent test exact column order,Passed
+Independent test shape,Passed
+Independent test frozen row count,Passed
+Test partition only,Passed
+Test unique source identifiers,Passed
+Test source identifier range,Passed
+Test integral source identifiers,Passed
+Test unique serving vectors,Passed
+Test missing cells zero,Passed
+Test finite numeric values,Passed
+Test nonnegative amount,Passed
+Test both labels present,Passed
+Test chronological boundary,Passed
+Test frozen minimum time,Passed
+Test frozen maximum time,Passed
+Test expected dtype source_row_id,Passed
+Test expected dtype Time,Passed
+Test expected dtype V1,Passed
+Test expected dtype V2,Passed
+Test expected dtype V3,Passed
+Test expected dtype V4,Passed
+Test expected dtype V5,Passed
+Test expected dtype V6,Passed
+Test expected dtype V7,Passed
+Test expected dtype V8,Passed
+Test expected dtype V9,Passed
+Test expected dtype V10,Passed
+Test expected dtype V11,Passed
+Test expected dtype V12,Passed
+Test expected dtype V13,Passed
+Test expected dtype V14,Passed
+Test expected dtype V15,Passed
+Test expected dtype V16,Passed
+Test expected dtype V17,Passed
+Test expected dtype V18,Passed
+Test expected dtype V19,Passed
+Test expected dtype V20,Passed
+Test expected dtype V21,Passed
+Test expected dtype V22,Passed
+Test expected dtype V23,Passed
+Test expected dtype V24,Passed
+Test expected dtype V25,Passed
+Test expected dtype V26,Passed
+Test expected dtype V27,Passed
+Test expected dtype V28,Passed
+Test expected dtype Amount,Passed
+Test expected dtype Class,Passed
+Test expected dtype partition,Passed
+Test feature contract and metadata exclusion,Passed
+Test class totals,Passed
+Test score dimensions,Passed
+Finite bounded test scores,Passed
+Confusion matrix reconciles,Passed
+Test metric bounded average_precision,Passed
+Test metric bounded roc_auc,Passed
+Test metric bounded brier_score,Passed
+Test metric bounded accuracy,Passed
+Test metric bounded balanced_accuracy,Passed
+Test metric bounded precision,Passed
+Test metric bounded recall,Passed
+Test metric bounded f1,Passed
+Test metric bounded specificity,Passed
+MCC bounded,Passed
+Reliability counts reconcile,Passed
+Test bytes unchanged after evaluation,Passed
+Completed receipt identity,Passed
+Packet SHA-256 verified,Passed
+Packet records exactly one test scoring,Passed
+All recorded test validation checks passed,Passed
+Packet threshold EXACT,Passed
+Packet row counts match frozen test,Passed
+Packet confusion counts reconcile,Passed
+Validation comparison uses exact same threshold,Passed
+Natural test prevalence positive,Passed
+Locked bundle unchanged after scoring,Passed
+Inference source unchanged after scoring,Passed
+Lock unchanged after scoring,Passed
+Day 7 summary unchanged,Passed
+Model untouched,Passed
+Lock untouched,Passed
+Inference source untouched,Passed
+Frozen plan unchanged,Passed
+Audit receipt completed,Passed
+Aggregate packet unchanged,Passed
+Single total test read/score,Passed
+Exact locked evaluation threshold,Passed
+Original model remains private,Passed
+Test remains private,Passed
+Audit receipt and packet private,Passed
+No deployment authorization,Passed
+22 generated pre-summary reports,Passed
+Ten figure outputs,Passed
+Report sequence,Passed
+Figure sequence,Passed
+Nonempty reports/155_day8_input_inventory.csv,Passed
+Not ignored reports/155_day8_input_inventory.csv,Passed
+Nonempty reports/156_day8_locked_configuration_verification.csv,Passed
+Not ignored reports/156_day8_locked_configuration_verification.csv,Passed
+Nonempty reports/157_day8_test_data_overview.csv,Passed
+Not ignored reports/157_day8_test_data_overview.csv,Passed
+Nonempty reports/158_day8_test_schema_validation.csv,Passed
+Not ignored reports/158_day8_test_schema_validation.csv,Passed
+Nonempty reports/159_day8_test_class_distribution.csv,Passed
+Not ignored reports/159_day8_test_class_distribution.csv,Passed
+Nonempty reports/160_day8_final_test_performance.csv,Passed
+Not ignored reports/160_day8_final_test_performance.csv,Passed
+Nonempty reports/161_day8_test_confusion_counts.csv,Passed
+Not ignored reports/161_day8_test_confusion_counts.csv,Passed
+Nonempty reports/162_day8_test_per_class_metrics.csv,Passed
+Not ignored reports/162_day8_test_per_class_metrics.csv,Passed
+Nonempty reports/163_day8_threshold_lock_audit.csv,Passed
+Not ignored reports/163_day8_threshold_lock_audit.csv,Passed
+Nonempty reports/164_day8_validation_test_comparison.csv,Passed
+Not ignored reports/164_day8_validation_test_comparison.csv,Passed
+Nonempty reports/165_day8_test_error_rates.csv,Passed
+Not ignored reports/165_day8_test_error_rates.csv,Passed
+Nonempty reports/166_day8_test_metric_uncertainty.csv,Passed
+Not ignored reports/166_day8_test_metric_uncertainty.csv,Passed
+Nonempty reports/167_day8_test_calibration_reliability.csv,Passed
+Not ignored reports/167_day8_test_calibration_reliability.csv,Passed
+Nonempty reports/168_day8_test_ranking_reference.csv,Passed
+Not ignored reports/168_day8_test_ranking_reference.csv,Passed
+Nonempty reports/169_day8_test_alert_summary.csv,Passed
+Not ignored reports/169_day8_test_alert_summary.csv,Passed
+Nonempty reports/170_day8_test_limitations.csv,Passed
+Not ignored reports/170_day8_test_limitations.csv,Passed
+Nonempty reports/171_day8_model_artifact_verification.csv,Passed
+Not ignored reports/171_day8_model_artifact_verification.csv,Passed
+Nonempty reports/172_day8_evaluation_audit_summary.csv,Passed
+Not ignored reports/172_day8_evaluation_audit_summary.csv,Passed
+Nonempty reports/173_day8_model_card_summary.csv,Passed
+Not ignored reports/173_day8_model_card_summary.csv,Passed
+Nonempty reports/174_day8_deployment_privacy_checklist.csv,Passed
+Not ignored reports/174_day8_deployment_privacy_checklist.csv,Passed
+Nonempty reports/175_day9_handoff.csv,Passed
+Not ignored reports/175_day9_handoff.csv,Passed
+Nonempty reports/176_day8_deployment_readiness.json,Passed
+Not ignored reports/176_day8_deployment_readiness.json,Passed
+Nonempty images/64_day8_test_class_distribution.png,Passed
+Not ignored images/64_day8_test_class_distribution.png,Passed
+Nonempty images/65_day8_test_confusion_matrix.png,Passed
+Not ignored images/65_day8_test_confusion_matrix.png,Passed
+Nonempty images/66_day8_test_precision_recall.png,Passed
+Not ignored images/66_day8_test_precision_recall.png,Passed
+Nonempty images/67_day8_test_roc_curve.png,Passed
+Not ignored images/67_day8_test_roc_curve.png,Passed
+Nonempty images/68_day8_test_threshold_metrics.png,Passed
+Not ignored images/68_day8_test_threshold_metrics.png,Passed
+Nonempty images/69_day8_validation_test_ranking.png,Passed
+Not ignored images/69_day8_validation_test_ranking.png,Passed
+Nonempty images/70_day8_validation_test_errors.png,Passed
+Not ignored images/70_day8_validation_test_errors.png,Passed
+Nonempty images/71_day8_test_reliability.png,Passed
+Not ignored images/71_day8_test_reliability.png,Passed
+Nonempty images/72_day8_test_uncertainty.png,Passed
+Not ignored images/72_day8_test_uncertainty.png,Passed
+Nonempty images/73_day8_test_alert_volume.png,Passed
+Not ignored images/73_day8_test_alert_volume.png,Passed
+Nonempty docs/day8_final_evaluation.md,Passed
+Not ignored docs/day8_final_evaluation.md,Passed
+Nonempty docs/model_card.md,Passed
+Not ignored docs/model_card.md,Passed
+Nonempty README.md,Passed
+Not ignored README.md,Passed
+Nonempty CHANGELOG.md,Passed
+Not ignored CHANGELOG.md,Passed
+Not ignored reports/177_day8_validation_report.csv,Passed
+Not ignored reports/178_day8_summary.json,Passed
+All validations passed,Passed

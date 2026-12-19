@@ -1,0 +1,2 @@
+total_transactions,predicted_fraud,predicted_nonfraud,true_fraud_detected,fraud_missed,false_alerts,alert_rate,illustrative_validation_recall_target,test_recall,test_recall_meets_illustrative_target,action
+54461,113,54348,56,18,57,0.002074879271405226,0.8,0.7567567567567568,False,Report result unchanged; no post-test retuning

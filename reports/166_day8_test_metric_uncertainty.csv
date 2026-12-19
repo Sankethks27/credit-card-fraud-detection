@@ -1,0 +1,4 @@
+metric,successes,denominator,estimate,illustrative_wilson_95_lower,illustrative_wilson_95_upper,assumption
+precision,56,113,0.49557522123893805,0.4050633172767508,0.5863780768132133,independent Bernoulli observations; not a time-dependence-adjusted interval
+recall,56,74,0.7567567567567568,0.6479367133123634,0.8402350215921953,independent Bernoulli observations; not a time-dependence-adjusted interval
+specificity,54330,54387,0.9989519554305257,0.9986425181936951,0.9991909137654353,independent Bernoulli observations; not a time-dependence-adjusted interval

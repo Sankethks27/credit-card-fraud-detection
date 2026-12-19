@@ -1,0 +1,9 @@
+item,value,instruction
+model_lock,reports/152_day7_locked_configuration.json,Do not change threshold or model
+locked_model,models/final/day7_locked_fraud_model.joblib,Trusted local only; verify committed SHA-256 before loading
+inference_module,src/fraud_inference.py,Use same verified scoring helpers; exact feature names/order
+test_performance,reports/160_day8_final_test_performance.csv,Use actual independent evaluation; never retune to test
+model_card,docs/model_card.md,"Display intended use, limitations and actual test metrics"
+deployment_readiness,reports/176_day8_deployment_readiness.json,Build local educational Streamlit demo; external authorization pending
+privacy_checklist,reports/174_day8_deployment_privacy_checklist.csv,Review distribution/hosting permission before external access
+test_policy,independent evaluation completed,Do not reopen or rescore test; no post-test refit

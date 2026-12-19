@@ -1,0 +1,2 @@
+model,score_method,partition,rows,threshold,average_precision,roc_auc,brier_score,accuracy,balanced_accuracy,precision,recall,f1,specificity,mcc,true_negative,false_positive,false_negative,true_positive
+hist_leaves_15,sigmoid_logit,independent_test,54461,0.1695767562513482,0.7258476156989693,0.9789348756335352,0.0006135065304110681,0.9986228677402178,0.8778543560936413,0.49557522123893805,0.7567567567567568,0.5989304812834224,0.9989519554305257,0.6117681115503298,54330,57,18,56

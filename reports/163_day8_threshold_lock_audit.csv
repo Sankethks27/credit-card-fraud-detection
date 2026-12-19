@@ -1,0 +1,2 @@
+lock_sha256,locked_threshold_exact,evaluated_threshold_exact,decision_rule,threshold_change,alternative_thresholds_tested,model_fit,calibration_fit,manual_resampling,status
+7bc02b68daef0fc19233ec073f6fa1b10dca2c11605287064eb0566f426580c5,0.1695767562513482,0.1695767562513482,score >= threshold,False,False,False,False,False,Passed

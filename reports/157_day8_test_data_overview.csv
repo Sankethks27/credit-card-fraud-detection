@@ -1,0 +1,2 @@
+rows,columns,features,fraud_rows,nonfraud_rows,fraud_prevalence,minimum_time_seconds,maximum_time_seconds,missing_cells,duplicate_serving_vectors,score_seconds
+54461,33,29,74,54387,0.0013587704963184664,145248.0,172792.0,0,0,0.1747735000681132

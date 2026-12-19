@@ -1,0 +1,12 @@
+item,value
+model,hist_leaves_15
+version,1.0.0 educational locked model
+scoring_method,sigmoid_logit
+threshold,0.1695767562513482
+independent_test_average_precision,0.7258476156989693
+independent_test_recall,0.7567567567567568
+intended_use,Educational historical fraud ranking and portfolio demonstration
+fairness_evaluated,False; no demographic group validation
+operational_use,Not authorized or validated
+model_file,models/final/day7_locked_fraud_model.joblib
+model_card,docs/model_card.md

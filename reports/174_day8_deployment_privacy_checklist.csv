@@ -1,0 +1,8 @@
+check,status,instruction
+Locked model + inference source parity,Passed,Use exact source and bundle hashes
+One independent evaluation completed,Passed,No refit or threshold change based on test
+Local data and row-level artifacts excluded,Passed,No force-add of data or learned model artifacts
+Dataset terms for external distribution,Review required,Confirm original dataset permission and attribution
+Learned artifact privacy review,Review required,"Review potential disclosure, membership inference, and sharing risks"
+External hosting / redistribution authorization,Not granted,Local demo by default; public/restricted deployment only with permission
+Production financial use,Out of scope,"Educational demonstration, no payment decisions"

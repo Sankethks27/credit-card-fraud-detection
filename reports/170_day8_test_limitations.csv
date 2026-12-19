@@ -1,0 +1,10 @@
+topic,limitation
+Dataset/time,Two-day historical anonymized benchmark; chronological holdout does not establish current operational performance.
+Imbalance,Few fraud positives; metrics vary under prevalence shift and sampling uncertainty.
+Calibration,"Score mapping developed on earlier training and selected using development validation; Brier and reliability are diagnostic, not proof of calibrated future probabilities."
+Feature provenance,"V1–V28 are anonymized transformed variables; original PCA fit provenance unknown, limited feature semantics and no causal explanations."
+Repeated-vector rule,Global predeclared repeated-vector exclusion can remove genuine repeated transactions; conclusions apply to retained benchmark records.
+Fairness,No demographic or protected-attribute group evaluation; fairness and subgroup reliability not established.
+Decision policy,Educational threshold only; not authorized to block transactions or assess actual losses.
+Uncertainty,"Wilson intervals assume independent Bernoulli trials; no dependence-adjusted, external-market or prospective validation."
+Privacy and release,Keep raw and row-level data and model artifacts local; original terms and artifact disclosure review required before external release.

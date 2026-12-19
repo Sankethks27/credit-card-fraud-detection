@@ -1,0 +1,2 @@
+reference,test_prevalence,constant_score_ap,locked_test_average_precision,ap_ratio_to_prevalence,interpretation
+constant score AP (test prevalence),0.0013587704963184664,0.0013587704963184664,0.7258476156989693,534.1944188997509,arithmetic reference only; no secondary classifier scored

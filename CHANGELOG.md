@@ -50,3 +50,10 @@
 - Assessed raw/sigmoid scoring on natural development validation, locked one exact threshold and portable private fitted bundle, added strict inference source.
 - Added 24 reports, ten charts and Day 8 handoff. Independent test unopened; no post-lock refitting.
 <!-- /project7-day7 -->
+
+<!-- project7-day8 -->
+## Day 8 — v0.8.0
+- Verified committed Day 7 lock, exact threshold, trusted local model and frozen test fingerprint.
+- Completed one independent test score pass; published aggregate metrics, diagnostics, model card and Day 9 local-demo handoff.
+- Added 24 reports and ten figures, with no model fitting, retuning, threshold adjustment, post-test refit, learned-artifact distribution or external deployment.
+<!-- /project7-day8 -->

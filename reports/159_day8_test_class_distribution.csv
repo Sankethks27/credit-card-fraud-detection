@@ -1,0 +1,3 @@
+class,label,count,prevalence
+0,Non-fraud,54387,0.9986412295036815
+1,Fraud,74,0.0013587704963184664
